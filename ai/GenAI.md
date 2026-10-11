@@ -10,4 +10,9 @@ first, its ability to process vast amounts of information during training, allow
 Second, its in-context learning ability. LLMs can adapt to new tasks based on instructions or examples in your prompt without requiring additional training. 
 third, emergent capabilities that arise from scale. As these models grow larger, they develop abilities that weren't explicitly designed into them, sometimes surprising even their creators. 
 
+####
+
+
+
+
 
