@@ -17,5 +17,16 @@ The AI Fluency Framework consists of four core competencies (the 4Ds)
 * Diligence: Ensuring you interact with AI responsibly.
 ** focuses on responsible AI interactions. how are you ensuring fairness and controlling for potential biases? When making important decisions with AI assistants, how are you verifying the accuracy of the information presented to you? Are you protecting sensitive data? Have you considered how to be transparent about the involvement of AI? Are you willing to be accountable for the AI-assisted work you have done? Diligence means taking ownership of your AI-assisted work and being willing to stand behind final products created using AI. Diligence is critical for safe and ethical AI collaboration.
 
+Prompting
+Six foundational prompting techniques:
+Give context: Be specific about what you want, why you want it, and relevant background
+Show examples: Demonstrate the output style or format you're looking for
+Specify constraints: Clearly define format, length, and other output requirements
+Break complex tasks into steps: Guide the AI through multi-step reasoning
+Ask the AI to think first: Give space for the AI to work through its process
+Define the AI's role or tone: Specify how you want the AI to communicate
+The "secret weapon": Ask the AI itself to help improve your prompt
+Successful prompting is iterative (and perhaps also collaborative with the AI!). Expect to refine your approach based on results
+
 
 
