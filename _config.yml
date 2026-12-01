@@ -25,7 +25,7 @@ exclude:
   - scripts
   - Gemfile.lock
   - ai
-  - ai-system-design-mastery
+  - ai-system-design
   - architecture-decision-record
   - cloud
   - event-driven-architecture
