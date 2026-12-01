@@ -11,7 +11,7 @@ permalink: /blogs/life-is-a-staircase/
   <p class="page-lede">Yesterday gives us perspective. Today gives us a chance to try. Tomorrow gives us somewhere to head — one step at a time.</p>
 
   <figure class="article-hero" style="margin: 2rem 0 2.5rem;">
-    <img src="{{ '/assets/images/life-is-a-staircase.jpg' | relative_url }}"
+    <img src="{{ '/assets/images/life-is-a-staircase.svg' | relative_url }}"
          alt="A woman with a backpack climbing flower-lined steps towards a sunrise. The steps represent yesterday's experience, today's experiment and tomorrow's expectation."
          loading="lazy"
          style="display:block;width:100%;height:auto;max-width:100%;object-fit:contain;">
