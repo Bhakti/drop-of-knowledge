@@ -45,3 +45,16 @@ for source in ROOT.rglob("*.md"):
     count += 1
 
 print(f"Prepared {count} knowledge documents.")
+
+# The original repository Markdown files are source material, not Jekyll pages.
+# Remove them from the temporary Actions checkout after copying them into _docs.
+# This does not delete or modify files in the GitHub repository.
+for source in ROOT.rglob("*.md"):
+    rel = source.relative_to(ROOT)
+    if any(part in EXCLUDED for part in rel.parts):
+        continue
+    if source.name.lower() in {"readme.md", "aboutme.md"}:
+        continue
+    source.unlink()
+
+print("Removed source Markdown from the temporary build workspace.")
