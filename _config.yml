@@ -1,0 +1,26 @@
+title: Drop of Knowledge
+description: A practical knowledge library for solution architecture, cloud-native engineering, and AI-native systems.
+url: https://bhakti.github.io
+baseurl: /drop-of-knowledge
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+collections:
+  docs:
+    output: true
+    permalink: /knowledge/:path/
+defaults:
+  - scope:
+      path: ""
+      type: docs
+    values:
+      layout: doc
+      permalink: /knowledge/:path/
+exclude:
+  - README.md
+  - AboutMe.md
+  - scripts
+  - Gemfile.lock
