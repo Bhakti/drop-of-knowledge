@@ -1,17 +1,19 @@
 ---
 layout: default
 title: Courses
-description: Structured courses on Artificial Intelligence, Engineering and Enterprise AI Architecture.
+description: Structured courses on Artificial Intelligence, AI Engineering, AI System Design and Cloud Native Architecture, Enterprise AI Architecture, and Forward Deployed Engineering.
 permalink: /courses/
 ---
 <section class="page-shell">
   <p class="eyebrow">STRUCTURED LEARNING PATHS</p>
   <h1 class="page-title">Courses<span>.</span></h1>
-  <p class="page-lede">Go beyond reading. Build knowledge progressively through guided modules, architecture examples, practical exercises and hands-on projects.</p>
+  <p class="page-lede">Build capability progressively through guided modules, architecture examples, practical exercises and hands-on projects.</p>
   <div class="content-grid">
-    <article class="content-card"><span class="domain-label">01 / ARTIFICIAL INTELLIGENCE</span><h2>Artificial Intelligence</h2><p>Learn AI foundations, Generative AI, LLMs, RAG, agentic AI, evaluation and responsible AI.</p><span class="text-link">Learning path · Coming soon</span></article>
-    <article class="content-card"><span class="domain-label">02 / ENGINEERING</span><h2>Engineering</h2><p>Develop skills in system design, distributed systems, microservices, cloud-native engineering and software architecture.</p><span class="text-link">Learning path · Coming soon</span></article>
-    <article class="content-card"><span class="domain-label">03 / ENTERPRISE ARCHITECTURE</span><h2>Enterprise AI Architecture</h2><p>Explore enterprise AI reference architectures, integration, security, governance, operating models and real-world design trade-offs.</p><span class="text-link">Learning path · Coming soon</span></article>
+    <article class="content-card"><span class="domain-label">01 / ARTIFICIAL INTELLIGENCE</span><h2>Artificial Intelligence</h2><p>Learn AI foundations, Generative AI, LLMs, RAG, agentic AI, evaluation and responsible AI.</p><span class="text-link">Learning paths · Coming soon</span></article>
+    <article class="content-card"><span class="domain-label">02 / AI ENGINEERING</span><h2>AI Engineering</h2><p>Build AI applications and agents; learn orchestration, tool integration, evaluation, testing and deployment.</p><span class="text-link">Learning paths · Coming soon</span></article>
+    <article class="content-card"><span class="domain-label">03 / SYSTEM DESIGN &amp; CLOUD</span><h2>AI System Design &amp; Cloud Native Architecture</h2><p>Design distributed AI systems and learn microservices, scalability, resilience, cloud-native platforms and infrastructure.</p><span class="text-link">Learning paths · See AI System Design below</span></article>
+    <article class="content-card"><span class="domain-label">04 / ENTERPRISE ARCHITECTURE</span><h2>Enterprise AI Architecture</h2><p>Explore enterprise AI reference architectures, integration, security, governance, operating models and real-world design trade-offs.</p><span class="text-link">Learning paths · Coming soon</span></article>
+    <article class="content-card"><span class="domain-label">05 / FORWARD DEPLOYED ENGINEERING</span><h2>Forward Deployed Engineering (FDE)</h2><p>Learn problem discovery, rapid prototyping, customer and domain collaboration, enterprise integration and production delivery.</p><span class="text-link">Learning paths · Coming soon</span></article>
   </div>
-  <section class="section"><p class="eyebrow">AVAILABLE LEARNING PATH</p><h2>AI System Design</h2><p class="section-lede">A structured course covering AI system design concepts, architecture patterns and practical banking-oriented labs.</p><p>The existing AI System Design course is being developed as a dedicated learning path within Drop of Knowledge. Its modules remain part of the Courses pillar.</p></section>
+  <section class="section"><p class="eyebrow">AVAILABLE LEARNING PATH</p><h2>AI System Design</h2><p class="section-lede">A structured course covering AI system design concepts, architecture patterns and practical banking-oriented labs.</p><p>The existing AI System Design course is part of the AI System Design &amp; Cloud Native Architecture pillar. Its modules remain available as a dedicated learning path.</p><a class="text-link" href="{{ '/ai-system-design/' | relative_url }}">Explore AI System Design →</a></section>
 </section>
