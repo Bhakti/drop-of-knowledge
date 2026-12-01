@@ -11,7 +11,7 @@ permalink: /blogs/the-broken-pencil/
   <p class="page-lede">Sometimes, what feels like a difficult chapter can change the way we see ourselves.</p>
 
   <figure class="article-hero" style="margin: 2rem 0 2.5rem;">
-    <img src="{{ '/assets/images/the-broken-pencil-cover.svg' | relative_url }}"
+    <img src="{{ '/assets/images/the-broken-pencil-cover.jpg' | relative_url }}"
          alt="The Broken Pencil — Let Life Sharpen You. A pencil and vintage sharpener illustrate resilience and growth."
          loading="lazy"
          style="display:block;width:100%;height:auto;max-width:100%;object-fit:contain;">
