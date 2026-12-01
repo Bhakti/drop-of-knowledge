@@ -24,3 +24,14 @@ exclude:
   - AboutMe.md
   - scripts
   - Gemfile.lock
+  - ai
+  - architecture-decision-record
+  - cloud
+  - event-driven-architecture
+  - interview-questions
+  - kiro
+  - labs
+  - leetcode
+  - microservices-architecture
+  - portfolio
+  - system-design
