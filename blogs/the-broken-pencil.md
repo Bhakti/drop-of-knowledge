@@ -10,7 +10,12 @@ permalink: /blogs/the-broken-pencil/
   <h1 class="page-title">The Broken Pencil<span>.</span></h1>
   <p class="page-lede">Sometimes, what feels like breaking you is actually shaping you.</p>
 
-  <p><em>A reflection on resilience, personal growth and finding meaning in difficult moments.</em></p>
+  <figure class="article-hero">
+  <img src="{{ '/assets/images/the-broken-pencil-cover.svg' | relative_url }}" alt="The Broken Pencil — Let Life Sharpen You, an illustration about resilience and growth." loading="lazy">
+  <figcaption>The Broken Pencil — a reminder that challenges can shape us.</figcaption>
+</figure>
+
+<p><em>A reflection on resilience, personal growth and finding meaning in difficult moments.</em></p>
 
   <h2>The pencil and the sharpener</h2>
 
