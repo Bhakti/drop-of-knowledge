@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" role="img" aria-labelledby="title desc">
+<title id="title">Life is a staircase</title>
+<desc id="desc">A woman with a backpack climbs three flower-lined steps towards a sunrise. The steps are Yesterday: Experience, Today: Experiment, Tomorrow: Expectation.</desc>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e9f4ff"/><stop offset=".62" stop-color="#fff2d4"/><stop offset="1" stop-color="#f8d99e"/></linearGradient>
+  <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#b8d7a4"/><stop offset="1" stop-color="#658d6a"/></linearGradient>
+  <linearGradient id="step" x2="0" y2="1"><stop stop-color="#e8dfd0"/><stop offset="1" stop-color="#b6a99a"/></linearGradient>
+  <radialGradient id="sun"><stop stop-color="#fff9bd"/><stop offset="1" stop-color="#f7b846"/></radialGradient>
+</defs>
+<rect width="900" height="1125" fill="#fbf7ee"/>
+<rect x="0" y="0" width="900" height="690" fill="url(#sky)"/>
+<g fill="none" stroke="#fff" stroke-width="5" opacity=".55"><path d="M-20 120 Q150 60 330 120T700 100"/><path d="M60 190 Q240 140 430 190T900 170"/></g>
+<circle cx="735" cy="530" r="90" fill="url(#sun)"/>
+<g stroke="#f3b84b" stroke-width="8" stroke-linecap="round" opacity=".55"><path d="M735 405v-58M625 450l-42-42M845 450l42-42M605 530h-60M865 530h50M650 615l-42 42M820 615l42 42"/></g>
+<path d="M0 650L140 520 235 620 340 500 480 630 610 520 760 650 900 540V780H0Z" fill="#a9bfd0"/>
+<path d="M0 690L140 570 235 650 340 555 480 680 610 585 760 690 900 590V820H0Z" fill="#7899a9" opacity=".7"/>
+<path d="M0 760Q190 650 340 760T660 730T900 710V1125H0Z" fill="url(#hill)"/>
+<path d="M0 820Q180 735 350 825T700 800T900 790" fill="none" stroke="#47775b" stroke-width="10" opacity=".55"/>
+<path d="M0 875Q180 790 330 870T650 850T900 825" fill="none" stroke="#d8e4b7" stroke-width="6" opacity=".8"/>
+<!-- climbing staircase -->
+<g stroke="#75695f" stroke-width="5" stroke-linejoin="round">
+  <path d="M90 1040H590V955H690V870H785V785H870V1040Z" fill="url(#step)"/>
+  <path d="M90 1040H590V955H690V870H785V785H870" fill="none" stroke="#f5eee2" stroke-width="10"/>
+  <path d="M90 1040V1080H590V1040M590 955V995H690V955M690 870V910H785V870M785 785V825H870V785" fill="#9e9184"/>
+</g>
+<g fill="#403a35" font-family="Georgia,serif" text-anchor="middle">
+  <text x="340" y="1002" font-size="34" font-weight="bold">YESTERDAY</text><text x="340" y="1035" font-size="29" fill="#b44c43" font-style="italic">Experience</text>
+  <text x="640" y="922" font-size="30" font-weight="bold">TODAY</text><text x="640" y="951" font-size="25" fill="#b44c43" font-style="italic">Experiment</text>
+  <text x="824" y="838" font-size="25" font-weight="bold">TOMORROW</text><text x="824" y="865" font-size="22" fill="#b44c43" font-style="italic">Expectation</text>
+</g>
+<!-- woman climbing -->
+<g stroke="#303b45" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M340 790L310 875 275 925" fill="none"/><path d="M365 795L405 865 450 895" fill="none"/>
+  <path d="M338 705L320 790 370 805 400 735Z" fill="#d65e83"/>
+  <path d="M335 790L310 875 275 925" fill="none" stroke="#243b57" stroke-width="23"/>
+  <path d="M370 805L405 865 450 895" fill="none" stroke="#243b57" stroke-width="23"/>
+  <path d="M268 925l-30 8M448 895l28 4" fill="none" stroke="#f3f1e9" stroke-width="20"/>
+  <path d="M332 700Q310 660 342 625Q380 595 410 632L401 708Z" fill="#e9b18a"/>
+  <path d="M330 653Q320 603 368 590Q414 592 414 638Q388 620 370 640L352 673Z" fill="#342b2a"/>
+  <path d="M322 690Q290 700 300 770L340 800 380 780 370 710Z" fill="#365c91"/>
+  <path d="M323 720Q345 700 373 723L378 780 333 794Z" fill="#547caf"/>
+  <path d="M360 710L390 740" fill="none" stroke="#d9e6f5" stroke-width="5"/>
+  <path d="M394 738L425 790" fill="none" stroke="#e9b18a" stroke-width="14"/>
+</g>
+<!-- flowers and grasses -->
+<g stroke="#436f4e" stroke-width="5" fill="none"><path d="M40 1050l20-90m-2 65l-24-22m32 3l18-22M720 1010l18-95m-3 68l-22-19m32 0l20-26M820 980l20-88m-4 55l-24-16"/></g>
+<g fill="#f3d06c" stroke="#d58b6a" stroke-width="3"><circle cx="58" cy="955" r="12"/><circle cx="84" cy="986" r="10"/><circle cx="747" cy="914" r="12"/><circle cx="788" cy="943" r="10"/><circle cx="835" cy="885" r="11"/></g>
+<g fill="#fff" stroke="#d98a9a" stroke-width="3"><circle cx="45" cy="1012" r="9"/><circle cx="775" cy="1000" r="9"/><circle cx="858" cy="955" r="9"/></g>
+<text x="450" y="90" text-anchor="middle" font-family="Georgia,serif" font-size="62" fill="#30343a" font-style="italic">Life is a staircase</text>
+<path d="M190 115Q450 150 710 115" fill="none" stroke="#c45d57" stroke-width="5"/>
+<text x="450" y="175" text-anchor="middle" font-family="Georgia,serif" font-size="29" fill="#555">Experience • Experiment • Expectation</text>
+</svg>
