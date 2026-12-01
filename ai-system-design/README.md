@@ -17,6 +17,7 @@ A structured, hands-on learning path for designing production-grade AI systems, 
 | [09 — AI Evaluation, Testing & Quality Engineering](09-ai-evaluation-testing-quality-engineering/README.md) | Evaluation strategy, golden datasets, LLM and RAG metrics, agent testing, adversarial evaluation, human review, statistical confidence, release gates and continuous quality monitoring | Learning material |
 | [10 — AI Architecture Performance, Scalability & Cost Optimisation](10-ai-architecture-performance-scalability-cost-optimisation/README.md) | Workload modelling, latency, throughput, capacity planning, inference serving, autoscaling, caching, RAG and agent optimisation, FinOps, benchmarking and resilience | Learning material |
 | [11 — AI Architecture Patterns, Reference Architectures & Enterprise Integration](11-enterprise-ai-architecture-patterns-reference-architectures-integration/README.md) | Enterprise reference architecture, pattern selection, API/event/workflow integration, data contracts, legacy modernisation, identity, deployment topologies, ADRs and architecture assurance | Learning material |
+| [12 — AI Architecture Strategy, Operating Models & Enterprise Transformation](12-ai-architecture-strategy-operating-models-enterprise-transformation/README.md) | AI ambition, opportunity portfolio, enterprise capability map, operating models, governance, roadmap, investment, skills, risk, adoption and executive measurement | Learning material |
 
 ## How to study
 1. Follow the modules in numerical order.
