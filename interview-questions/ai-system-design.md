@@ -13,10 +13,3 @@ The architecture would include an agent runtime, a constrained set of tools, aut
 I would evaluate accuracy, explainability, latency, cost, failure behaviour and the ability to disable or roll back the capability. I would progress through a controlled evaluation and approval process before considering production use
 
 
-
-----
-
-# Why not let an AI agent directly open a bank account?
-
-### Interview Answer
-
