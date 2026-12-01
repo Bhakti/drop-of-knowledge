@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">The Broken Pencil — Let Life Sharpen You</title>
+<desc id="desc">A warm editorial illustration of a pencil and vintage sharpener on a wooden desk, with a message about resilience and growth.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff4d7"/><stop offset=".55" stop-color="#e8c88f"/><stop offset="1" stop-color="#80502f"/></linearGradient>
+  <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#9a6840"/><stop offset="1" stop-color="#3f291e"/></linearGradient>
+  <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#e4c58b"/><stop offset=".45" stop-color="#6c4a2d"/><stop offset="1" stop-color="#241d19"/></linearGradient>
+  <linearGradient id="pencil" x2="0" y2="1"><stop stop-color="#ffd64e"/><stop offset="1" stop-color="#c88718"/></linearGradient>
+  <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<circle cx="1220" cy="100" r="190" fill="#fff7df" opacity=".5"/>
+<g opacity=".16" fill="#6c492d"><rect x="1090" y="70" width="250" height="24" rx="8"/><rect x="1130" y="105" width="210" height="18" rx="8"/><rect x="1160" y="132" width="180" height="14" rx="7"/></g>
+<text x="86" y="96" fill="#15445b" font-family="Georgia,serif" font-size="28" letter-spacing="4">LEADERSHIP &amp; MINDSET</text>
+<text x="82" y="218" fill="#17384d" font-family="Georgia,serif" font-size="94" font-weight="bold">The Broken Pencil</text>
+<text x="88" y="290" fill="#1d536b" font-family="Georgia,serif" font-size="62" font-style="italic">Let Life Sharpen You</text>
+<path d="M90 315 Q390 340 730 312" fill="none" stroke="#d99b26" stroke-width="7" stroke-linecap="round"/>
+<text x="90" y="395" fill="#2f261f" font-family="Georgia,serif" font-size="34" font-style="italic">Not every experience that hurts you</text>
+<text x="90" y="440" fill="#2f261f" font-family="Georgia,serif" font-size="34" font-style="italic">is meant to break you.</text>
+<text x="90" y="485" fill="#2f261f" font-family="Georgia,serif" font-size="34" font-style="italic">Some are meant to sharpen you.</text>
+<ellipse cx="1030" cy="570" rx="340" ry="48" fill="#24180f" opacity=".35" filter="url(#shadow)"/>
+<rect y="570" width="1440" height="330" fill="url(#wood)"/>
+<path d="M0 625 Q340 590 700 635 T1440 615 M0 760 Q370 730 760 770 T1440 745" stroke="#d49b60" stroke-width="4" opacity=".18" fill="none"/>
+<g transform="translate(700 390) rotate(-13)">
+  <path d="M-300 95 L205 95 L270 122 L205 149 L-300 149 Z" fill="url(#pencil)" stroke="#754a1d" stroke-width="5"/>
+  <path d="M-300 95 L-380 122 L-300 149 Z" fill="#d6b48a"/>
+  <path d="M-380 122 L-350 122 L-300 95 L-300 149 Z" fill="#342b25"/>
+  <path d="M-300 101 L200 101" stroke="#fff0a5" stroke-width="5" opacity=".6"/>
+</g>
+<g transform="translate(1050 430)">
+  <rect x="-90" y="30" width="235" height="190" rx="54" fill="url(#metal)" stroke="#38291d" stroke-width="8"/>
+  <rect x="-42" y="8" width="112" height="52" rx="14" fill="#785334"/>
+  <rect x="-18" y="48" width="55" height="125" rx="8" fill="#d5c4a2" stroke="#2d2923" stroke-width="7"/>
+  <path d="M-3 62 L25 62 L25 145 L-3 145 Z" fill="#55504a"/>
+  <circle cx="8" cy="90" r="7" fill="#e9d3a3"/><circle cx="8" cy="130" r="7" fill="#e9d3a3"/>
+  <path d="M140 92 L212 145 L195 163 L127 116" fill="#513821" stroke="#211a15" stroke-width="8"/>
+  <circle cx="205" cy="155" r="17" fill="#211a15"/>
+</g>
+<g fill="#e9c18b" stroke="#8c5b34" stroke-width="4">
+ <path d="M330 640 q-50 -55 0 -100 q-12 54 0 100z"/><path d="M410 700 q-45 -42 4 -80 q-8 43 -4 80z"/><path d="M1280 680 q-52 -52 -2 -100 q-12 53 2 100z"/>
+</g>
+<rect x="72" y="785" width="880" height="82" rx="18" fill="#0e4c67" opacity=".96"/>
+<text x="112" y="837" fill="#fff7e9" font-family="Georgia,serif" font-size="36" font-style="italic">Don’t let the process make you bitter.</text>
+<text x="112" y="878" fill="#ffd15b" font-family="Georgia,serif" font-size="36" font-style="italic">Let it make you better.</text>
+<text x="1010" y="824" fill="#fff5df" font-family="Georgia,serif" font-size="25">Keep Growing.</text>
+<text x="1010" y="858" fill="#fff5df" font-family="Georgia,serif" font-size="25">Keep Learning.</text>
+<text x="1010" y="892" fill="#fff5df" font-family="Georgia,serif" font-size="25">Keep Moving Forward.</text>
+</svg>
