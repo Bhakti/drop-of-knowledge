@@ -1,6 +1,6 @@
 # Drop of Knowledge
 
-A practical knowledge platform covering Artificial Intelligence, Engineering, and Enterprise AI Architecture.
+A practical knowledge platform covering Artificial Intelligence, AI Engineering, AI System Design & Cloud Native Architecture, Enterprise AI Architecture, and Forward Deployed Engineering.
 
 ## Explore
 
@@ -10,9 +10,11 @@ A practical knowledge platform covering Artificial Intelligence, Engineering, an
 
 ## Knowledge domains
 
-- Artificial Intelligence: Generative AI, RAG, agentic systems, evaluation, and responsible AI.
-- Engineering: software design, system design, distributed systems, cloud-native engineering, and integration.
-- Enterprise AI Architecture: AI-native architecture, enterprise patterns, governance, security, operating models, and BFSI use cases.
+1. **Artificial Intelligence** — AI foundations, Generative AI, LLMs, RAG, agentic systems, evaluation, and responsible AI.
+2. **AI Engineering** — AI application development, agent frameworks, orchestration, tool integration, evaluation, testing, and deployment.
+3. **AI System Design & Cloud Native Architecture** — AI system patterns, distributed systems, microservices, scalability, resilience, cloud-native platforms, containers, and Kubernetes.
+4. **Enterprise AI Architecture** — enterprise AI strategy, reference architectures, integration, governance, security, operating models, and BFSI use cases.
+5. **Forward Deployed Engineering (FDE)** — business problem discovery, rapid prototyping, domain collaboration, enterprise integration, production deployment, and measurable business outcomes.
 
 ## Existing learning content
 
@@ -21,4 +23,4 @@ A practical knowledge platform covering Artificial Intelligence, Engineering, an
 
 ## Purpose
 
-Drop of Knowledge brings together concise articles and structured courses to help technology professionals move from concepts to sound engineering and architecture decisions.
+Drop of Knowledge brings together concise articles and structured courses to help technology professionals move from concepts to sound engineering and architecture decisions, and turn ideas into production-ready solutions.
