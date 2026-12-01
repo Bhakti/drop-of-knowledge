@@ -12,6 +12,7 @@ A structured, hands-on learning path for designing production-grade AI systems, 
 | [04 — Agentic AI Architecture](04-agentic-ai-architecture/README.md) | Agent runtimes, tools, planning, orchestration, memory, HITL, security and evaluation | Learning material |
 | [05 — Multi-Agent Systems & Advanced Orchestration](05-multi-agent-systems-advanced-orchestration/README.md) | Collaboration patterns, stateful graphs, frameworks, MCP, A2A, reliability, governance, evaluation and cost | Learning material |
 | [06 — Production-Grade AI Architecture](06-production-grade-ai-architecture/README.md) | Deployment, model serving, data operations, LLMOps, observability, security, resilience, scaling and FinOps | Learning material |
+| [07 — AI Architecture Patterns for BFSI](07-ai-architecture-patterns-for-bfsi/README.md) | Onboarding, fraud, credit, personalisation, servicing, HITL, BFSI integration, reference patterns and architecture assurance | Learning material |
 
 ## How to study
 1. Follow the modules in numerical order.
