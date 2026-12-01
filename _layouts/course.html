@@ -1,0 +1,65 @@
+---
+layout: default
+---
+<div class="article-shell course-shell">
+  <a class="back-link" href="{{ '/ai-system-design/index.html' | relative_url }}">← Course overview</a>
+  <header class="article-header">
+    <p class="eyebrow">{{ page.section | default: 'AI SYSTEM DESIGN' }}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="article-deck">{{ page.description }}</p>{% endif %}
+  </header>
+  <article class="prose">{{ content }}</article>
+
+  {% assign course_pages = site.docs | where_exp: "item", "item.course_order != nil" | sort: "course_order" %}
+  {% assign current_index = nil %}
+  {% for item in course_pages %}
+    {% if item.url == page.url %}
+      {% assign current_index = forloop.index0 %}
+    {% endif %}
+  {% endfor %}
+
+  {% if current_index != nil %}
+    {% assign previous_index = current_index | minus: 1 %}
+    {% assign next_index = current_index | plus: 1 %}
+    <nav class="course-navigation" aria-label="Course page navigation">
+      {% if current_index > 0 %}
+        {% assign previous_page = course_pages[previous_index] %}
+        <a class="course-nav-link previous" href="{{ previous_page.url | relative_url }}">
+          <span class="course-nav-label">← Back</span>
+          <span class="course-nav-title">{{ previous_page.title }}</span>
+        </a>
+      {% else %}
+        <a class="course-nav-link previous" href="{{ '/' | relative_url }}">
+          <span class="course-nav-label">← Back</span>
+          <span class="course-nav-title">Drop of Knowledge home</span>
+        </a>
+      {% endif %}
+      {% if next_index < course_pages.size %}
+        {% assign next_page = course_pages[next_index] %}
+        <a class="course-nav-link next" href="{{ next_page.url | relative_url }}">
+          <span class="course-nav-label">Next →</span>
+          <span class="course-nav-title">{{ next_page.title }}</span>
+        </a>
+      {% else %}
+        <a class="course-nav-link next" href="{{ '/' | relative_url }}">
+          <span class="course-nav-label">Finish →</span>
+          <span class="course-nav-title">Drop of Knowledge home</span>
+        </a>
+      {% endif %}
+    </nav>
+    <p class="course-progress">PAGE {{ current_index | plus: 1 }} OF {{ course_pages.size }}</p>
+  {% endif %}
+  <div class="course-nav-home"><a href="{{ '/ai-system-design/index.html' | relative_url }}">Return to all modules</a></div>
+</div>
+
+<style>
+.course-navigation{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:54px;padding-top:24px;border-top:1px solid var(--line)}
+.course-nav-link{display:flex;flex-direction:column;gap:5px;padding:16px 18px;border:1px solid var(--line);border-radius:8px;background:#fff;transition:.2s}
+.course-nav-link:hover{border-color:#79b9a0;box-shadow:0 8px 22px #12345a10}
+.course-nav-link.next{text-align:right}
+.course-nav-label{font:10px 'DM Mono',monospace;letter-spacing:1px;color:var(--green);text-transform:uppercase}
+.course-nav-title{font-size:13px;font-weight:800;color:var(--blue)}
+.course-nav-home{text-align:center;margin-top:18px;font-size:12px;color:var(--muted)}
+.course-progress{font:10px 'DM Mono',monospace;color:var(--muted);text-align:center;margin-top:12px}
+@media(max-width:600px){.course-navigation{gap:8px}.course-nav-link{padding:12px 10px}.course-nav-title{font-size:11px}}
+</style>
