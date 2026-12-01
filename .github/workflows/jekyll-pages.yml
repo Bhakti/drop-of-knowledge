@@ -20,6 +20,8 @@ jobs:
         run: python3 scripts/prepare_docs.py
       - name: Setup Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
