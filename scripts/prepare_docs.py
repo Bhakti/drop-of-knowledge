@@ -5,7 +5,7 @@ import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
 DEST = ROOT / "_docs"
-EXCLUDED = {".git", ".github", "_site", "_docs", "scripts", "assets", "_layouts"}
+EXCLUDED = {".git", ".github", "_site", "_docs", "scripts", "assets", "_layouts", "blogs", "courses", "about"}
 
 
 def is_course_page(rel):
