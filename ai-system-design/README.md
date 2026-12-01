@@ -9,6 +9,7 @@ A structured, hands-on learning path for designing production-grade AI systems, 
 | [01 — Foundations of AI System Design](01-foundations-of-ai-system-design/README.md) | AI evolution, LLMs, transformers, inference, model families, application architecture, NFRs and responsible AI | Learning material |
 | [02 — Prompt Engineering & Model Selection](02-prompt-engineering-model-selection/README.md) | Prompt design, structured output, tool calling, model evaluation and routing | Learning material |
 | [03 — RAG Architecture](03-rag-architecture/README.md) | Ingestion, chunking, embeddings, retrieval, reranking, security and evaluation | Learning material |
+| [04 — Agentic AI Architecture](04-agentic-ai-architecture/README.md) | Agent runtimes, tools, planning, orchestration, memory, HITL, security and evaluation | Learning material |
 
 ## How to study
 1. Follow the modules in numerical order.
