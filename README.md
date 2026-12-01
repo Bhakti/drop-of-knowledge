@@ -1,6 +1,6 @@
 # Drop of Knowledge
 
-A practical knowledge platform covering Artificial Intelligence, AI Engineering, AI System Design & Cloud Native Architecture, Enterprise AI Architecture, and Forward Deployed Engineering.
+A practical knowledge platform covering Artificial Intelligence, AI Engineering, AI System Design & Cloud Native Architecture, Enterprise AI Architecture, Forward Deployed Engineering, and Leadership & Mindset.
 
 ## Explore
 
@@ -15,6 +15,7 @@ A practical knowledge platform covering Artificial Intelligence, AI Engineering,
 3. **AI System Design & Cloud Native Architecture** — AI system patterns, distributed systems, microservices, scalability, resilience, cloud-native platforms, containers, and Kubernetes.
 4. **Enterprise AI Architecture** — enterprise AI strategy, reference architectures, integration, governance, security, operating models, and BFSI use cases.
 5. **Forward Deployed Engineering (FDE)** — business problem discovery, rapid prototyping, domain collaboration, enterprise integration, production deployment, and measurable business outcomes.
+6. **Leadership & Mindset** — technical leadership, strategic thinking, decision-making, communication, influence, continuous learning, resilience, and career growth.
 
 ## Existing learning content
 
@@ -23,4 +24,4 @@ A practical knowledge platform covering Artificial Intelligence, AI Engineering,
 
 ## Purpose
 
-Drop of Knowledge brings together concise articles and structured courses to help technology professionals move from concepts to sound engineering and architecture decisions, and turn ideas into production-ready solutions.
+Drop of Knowledge brings together concise articles and structured courses to help technology professionals move from concepts to sound engineering and architecture decisions, lead with clarity, and turn ideas into production-ready solutions.
