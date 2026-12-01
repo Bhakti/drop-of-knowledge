@@ -5,6 +5,7 @@ A practical knowledge repository covering solution architecture, microservices, 
 ## Topics
 
 - [Microservices Architecture Series](microservices/README.md)
+- [AI System Design Mastery](ai-system-design-mastery/README.md) — structured modules, lessons and hands-on banking architecture labs.
 
 ## Purpose
 
