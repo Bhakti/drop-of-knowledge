@@ -15,6 +15,7 @@ A structured, hands-on learning path for designing production-grade AI systems, 
 | [07 — AI Architecture Patterns for BFSI](07-ai-architecture-patterns-for-bfsi/README.md) | Onboarding, fraud, credit, personalisation, servicing, HITL, BFSI integration, reference patterns and architecture assurance | Learning material |
 | [08 — AI Security, Responsible AI & Model Governance](08-ai-security-responsible-ai-model-governance/README.md) | Threat modelling, prompt injection, RAG and agent security, privacy, fairness, model risk, governance, supply chain and incident response | Learning material |
 | [09 — AI Evaluation, Testing & Quality Engineering](09-ai-evaluation-testing-quality-engineering/README.md) | Evaluation strategy, golden datasets, LLM and RAG metrics, agent testing, adversarial evaluation, human review, statistical confidence, release gates and continuous quality monitoring | Learning material |
+| [10 — AI Architecture Performance, Scalability & Cost Optimisation](10-ai-architecture-performance-scalability-cost-optimisation/README.md) | Workload modelling, latency, throughput, capacity planning, inference serving, autoscaling, caching, RAG and agent optimisation, FinOps, benchmarking and resilience | Learning material |
 
 ## How to study
 1. Follow the modules in numerical order.
