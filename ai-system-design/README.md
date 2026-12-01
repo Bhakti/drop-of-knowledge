@@ -10,6 +10,7 @@ A structured, hands-on learning path for designing production-grade AI systems, 
 | [02 — Prompt Engineering & Model Selection](02-prompt-engineering-model-selection/README.md) | Prompt design, structured output, tool calling, model evaluation and routing | Learning material |
 | [03 — RAG Architecture](03-rag-architecture/README.md) | Ingestion, chunking, embeddings, retrieval, reranking, security and evaluation | Learning material |
 | [04 — Agentic AI Architecture](04-agentic-ai-architecture/README.md) | Agent runtimes, tools, planning, orchestration, memory, HITL, security and evaluation | Learning material |
+| [05 — Multi-Agent Systems & Advanced Orchestration](05-multi-agent-systems-advanced-orchestration/README.md) | Collaboration patterns, stateful graphs, frameworks, MCP, A2A, reliability, governance, evaluation and cost | Learning material |
 
 ## How to study
 1. Follow the modules in numerical order.
