@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Module 12 — AI Architecture Strategy, Operating Models & Enterprise Transformation"
+permalink: /ai-system-design/12-ai-architecture-strategy-operating-models-enterprise-transformation/README.html
+---
+
 # Module 12 — AI Architecture Strategy, Operating Models & Enterprise Transformation
 
 ## Purpose
