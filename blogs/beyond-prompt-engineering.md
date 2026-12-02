@@ -1,13 +1,13 @@
 ---
 layout: default
-title: "Beyond Prompt Engineering: What Is AI Engineering?"
+title: "What Is AI Engineering?"
 description: "A practical look at what it takes to turn an impressive AI response into a useful, dependable application."
 permalink: /blogs/beyond-prompt-engineering/
 ---
 
 <article class="page-shell">
   <p class="eyebrow">02 / AI ENGINEERING</p>
-  <h1 class="page-title">Beyond Prompt Engineering: What Is AI Engineering?<span>.</span></h1>
+  <h1 class="page-title">What Is AI Engineering?<span>.</span></h1>
   <p class="page-lede">Writing a good prompt is a useful starting point. Building something people can rely on takes a much broader kind of engineering.</p>
 
   <p>It is easy to be impressed by what an AI model can do. Ask a question and it can explain a difficult idea, summarise a long document, help write code or suggest a way forward. A few thoughtful instructions can make the response even better.</p>
@@ -107,7 +107,27 @@ permalink: /blogs/beyond-prompt-engineering/
 
   <p>That is where architecture connects the technical choices to the business outcome.</p>
 
-  <h2>6. How do we build an AI application?</h2>
+  <h2>6. What does an AI Engineer actually do?</h2>
+
+  <p>An AI Engineer turns AI capabilities into software that solves a real problem. The role sits at the intersection of application development, data, model integration and production engineering. It is not simply about writing prompts or training a model.</p>
+
+  <p>The exact responsibilities vary by organisation, but an AI Engineer may:</p>
+
+  <ul>
+    <li><strong>Understand the use case:</strong> work with product owners and domain experts to clarify the user need, expected outcome and constraints.</li>
+    <li><strong>Choose and integrate models:</strong> evaluate suitable foundation models, connect to model APIs or deployed models, and manage prompts, context and model parameters.</li>
+    <li><strong>Build the application:</strong> develop services, APIs and user-facing capabilities that bring the model into an existing product or workflow.</li>
+    <li><strong>Work with enterprise data:</strong> build retrieval pipelines, use embeddings and vector search where appropriate, and make sure answers are grounded in authorised information.</li>
+    <li><strong>Implement tools and workflows:</strong> connect approved tools and services, manage orchestration and define when a person must review or approve an action.</li>
+    <li><strong>Evaluate and improve quality:</strong> create test datasets, assess relevance and factual grounding, test edge cases and reduce issues such as hallucinations.</li>
+    <li><strong>Build for production:</strong> address security, privacy, resilience, latency, cost, monitoring, logging and ongoing maintenance.</li>
+  </ul>
+
+  <p>In practice, an AI Engineer spends time writing and reviewing code, experimenting with models, debugging retrieval or integration issues, analysing evaluation results and working with other disciplines. The role requires curiosity and experimentation, but also the discipline to make sensible engineering trade-offs.</p>
+
+  <p>It is also worth distinguishing the role from related disciplines. A Machine Learning Engineer may focus more deeply on training, fine-tuning and serving models. A Data Engineer builds and maintains data pipelines. An AI Engineer often concentrates on using existing models and combining them with data, software and business workflows to deliver a complete application. There is overlap, and the boundaries differ between organisations.</p>
+
+  <h2>7. How do we build an AI application?</h2>
 
   <p>Let's take a small example: an internal banking knowledge assistant that helps employees find answers in approved account-opening policies.</p>
 
