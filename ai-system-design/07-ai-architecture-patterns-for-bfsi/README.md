@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Module 07 — AI Architecture Patterns for BFSI"
+permalink: /ai-system-design/07-ai-architecture-patterns-for-bfsi/README.html
+---
+
 # Module 07 — AI Architecture Patterns for BFSI
 
 Learn to translate AI capabilities into safe, valuable banking solutions across onboarding, fraud, credit, financial crime, servicing and personalisation.
