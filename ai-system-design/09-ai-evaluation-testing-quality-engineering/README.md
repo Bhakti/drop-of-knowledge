@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Module 09 — AI Evaluation, Testing & Quality Engineering"
+permalink: /ai-system-design/09-ai-evaluation-testing-quality-engineering/README.html
+---
+
 # Module 09 — AI Evaluation, Testing & Quality Engineering
 
 ## Purpose
