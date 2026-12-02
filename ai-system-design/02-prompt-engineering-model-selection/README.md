@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Module 02 — Prompt Engineering and Model Selection"
+permalink: /ai-system-design/02-prompt-engineering-model-selection/README.html
+---
+
 # Module 02 — Prompt Engineering and Model Selection
 
 **Level:** Intermediate · **Effort:** 8–10 hours
