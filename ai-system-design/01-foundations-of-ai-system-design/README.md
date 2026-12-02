@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Module 01 — Foundations of AI System Design"
+permalink: /ai-system-design/01-foundations-of-ai-system-design/README.html
+---
+
 # Module 01 — Foundations of AI System Design
 
 ## Outcome
