@@ -10,6 +10,10 @@ permalink: /blogs/when-life-changes-the-plan/
   <h1 class="page-title">When Life Changes the Plan<span>.</span></h1>
   <p class="page-lede">Some chapters end before we feel ready. We may not understand the change straight away, but we can still choose how we meet what comes next.</p>
 
+  <figure class="article-image">
+    <img src="{{ '/assets/images/let_go_and_move_forward.png' | relative_url }}" alt="A woman moving forward on a new path, reflecting the courage to let go and embrace change." loading="lazy">
+  </figure>
+
   <p>Have you ever looked at a plan you once felt certain about and realised that life has taken you somewhere else?</p>
 
   <p>It could be a role you hoped to grow into, an opportunity that seemed within reach, a relationship you thought would last, or simply the picture you had in your mind of how this year would unfold.</p>
