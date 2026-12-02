@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Module 10 — AI Architecture Performance, Scalability & Cost Optimisation"
+permalink: /ai-system-design/10-ai-architecture-performance-scalability-cost-optimisation/README.html
+---
+
 # Module 10 — AI Architecture Performance, Scalability & Cost Optimisation
 
 ## Purpose
