@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Module 04 — Agentic AI Architecture"
+permalink: /ai-system-design/04-agentic-ai-architecture/README.html
+---
+
 # Module 04 — Agentic AI Architecture
 
 **Level:** Intermediate to Advanced · **Estimated effort:** 14–18 hours
