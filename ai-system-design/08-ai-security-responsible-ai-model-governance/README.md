@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Module 08 — AI Security, Responsible AI & Model Governance"
+permalink: /ai-system-design/08-ai-security-responsible-ai-model-governance/README.html
+---
+
 # Module 08 — AI Security, Responsible AI & Model Governance
 
 ## Purpose
