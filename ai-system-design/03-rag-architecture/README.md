@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Module 03 — Retrieval-Augmented Generation Architecture"
+permalink: /ai-system-design/03-rag-architecture/README.html
+---
+
 # Module 03 — Retrieval-Augmented Generation (RAG) Architecture
 
 **Level:** Intermediate · **Effort:** 10–12 hours
