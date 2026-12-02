@@ -11,11 +11,11 @@ permalink: /blogs/life-is-a-staircase/
   <p class="page-lede">Yesterday gives us perspective. Today gives us a chance to try. Tomorrow gives us somewhere to head — one step at a time.</p>
 
   <figure class="article-hero" style="margin: 2rem 0 2.5rem;">
-    <img src="{{ '/assets/images/life-is-a-staircase.svg' | relative_url }}"
-         alt="A woman with a backpack climbing flower-lined steps towards a sunrise. The steps represent yesterday's experience, today's experiment and tomorrow's expectation."
+    <img src="{{ '/assets/images/life_with_steps.png' | relative_url }}"
+         alt="A woman climbing a staircase towards AI advancement and learning, with the steps labelled Yesterday — Experience, Today — Experiment and Tomorrow — Expectation."
          loading="lazy"
          style="display:block;width:100%;height:auto;max-width:100%;object-fit:contain;">
-    <figcaption>We don't have to see the whole staircase. Sometimes, the next step is enough.</figcaption>
+    <figcaption>Yesterday — Experience. Today — Experiment. Tomorrow — Expectation. Keep learning, keep experimenting, and take the next step.</figcaption>
   </figure>
 
   <p>I recently came across a simple illustration: a woman walking up a staircase. The steps were labelled <strong>Yesterday — Experience, Today — Experiment, Tomorrow — Expectation.</strong></p>
