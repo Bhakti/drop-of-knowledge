@@ -6,3 +6,8 @@
 .article-image{max-width:680px;margin:32px auto 42px;}
 .article-image img{display:block;width:100%;max-width:560px;max-height:360px;height:auto;object-fit:contain;margin:0 auto;border-radius:10px;}
 @media(max-width:600px){.article-image{margin:24px auto 32px}.article-image img{max-height:280px}}
+
+/* Consistent, restrained image sizing across every blog article */
+.page-shell figure{max-width:680px;margin-left:auto;margin-right:auto;}
+.page-shell figure img{display:block;width:100%;max-width:560px !important;max-height:360px;height:auto;object-fit:contain;margin:0 auto;}
+@media(max-width:600px){.page-shell figure img{max-height:280px;}}
