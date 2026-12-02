@@ -9,6 +9,7 @@ permalink: /blogs/be-valuable-not-available/
   <p class="eyebrow">06 / LEADERSHIP &amp; MINDSET</p>
   <h1 class="page-title">Be Valuable, Not Available<span>.</span></h1>
   <p class="page-lede">You don't have to be available for everything to make a meaningful difference. Sometimes, the most valuable thing you can do is choose where your time and energy belong.</p>
+  <blockquote class="article-highlight"><strong>Your value grows when your choices reflect your priorities, not everyone else's expectations.</strong></blockquote>
 
   <p>Have you ever noticed how easily we say yes?</p>
 
