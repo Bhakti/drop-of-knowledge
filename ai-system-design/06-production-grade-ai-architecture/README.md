@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Module 06 — Production-Grade AI Architecture"
+permalink: /ai-system-design/06-production-grade-ai-architecture/README.html
+---
+
 # Module 06 — Production-Grade AI Architecture
 
 **Level:** Advanced / Enterprise  
