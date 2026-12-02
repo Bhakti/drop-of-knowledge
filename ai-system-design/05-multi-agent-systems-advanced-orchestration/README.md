@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Module 05 — Multi-Agent Systems & Advanced Orchestration"
+permalink: /ai-system-design/05-multi-agent-systems-advanced-orchestration/README.html
+---
+
 # Module 05 — Multi-Agent Systems & Advanced Orchestration
 
 **Level:** Intermediate to Advanced  
