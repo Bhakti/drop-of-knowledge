@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Module 11 — AI Architecture Patterns, Reference Architectures & Enterprise Integration"
+permalink: /ai-system-design/11-enterprise-ai-architecture-patterns-reference-architectures-integration/README.html
+---
+
 # Module 11 — AI Architecture Patterns, Reference Architectures & Enterprise Integration
 
 ## Purpose
