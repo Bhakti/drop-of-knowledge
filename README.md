@@ -5,10 +5,10 @@ A practical knowledge platform covering Artificial Intelligence, AI Engineering,
 ## Explore
 
 - [Blogs](https://bhakti.github.io/drop-of-knowledge/blogs/) — ideas, insights, practical engineering lessons, and architecture perspectives.
-- [Courses](https://bhakti.github.io/drop-of-knowledge/courses/) — structured learning paths, modules, exercises, and hands-on projects.
+- [Learning Paths](https://bhakti.github.io/drop-of-knowledge/courses/) — structured learning journeys, modules, exercises, and hands-on projects.
 - [About Me](https://bhakti.github.io/drop-of-knowledge/about/)
 
-## Knowledge domains
+## Six knowledge pillars
 
 1. **Artificial Intelligence** — AI foundations, Generative AI, LLMs, RAG, agentic systems, evaluation, and responsible AI.
 2. **AI Engineering** — AI application development, agent frameworks, orchestration, tool integration, evaluation, testing, and deployment.
@@ -24,4 +24,4 @@ A practical knowledge platform covering Artificial Intelligence, AI Engineering,
 
 ## Purpose
 
-Drop of Knowledge brings together concise articles and structured courses to help technology professionals move from concepts to sound engineering and architecture decisions, lead with clarity, and turn ideas into production-ready solutions.
+Drop of Knowledge brings together concise articles and structured learning paths to help technology professionals move from concepts to sound engineering and architecture decisions, lead with clarity, and turn ideas into production-ready solutions.
