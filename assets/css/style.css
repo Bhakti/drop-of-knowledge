@@ -25,3 +25,24 @@
 .latest-card .text-link{font-size:11px;font-weight:800;margin-top:auto}
 @media(max-width:850px){.latest-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.latest-grid{grid-template-columns:1fr}.site-header nav{gap:10px;font-size:9px}}
+
+/* Article library: searchable, filterable and URL-addressable pagination */
+.article-controls{display:grid;grid-template-columns:minmax(220px,2fr) repeat(2,minmax(150px,1fr));gap:12px;margin:24px 0 12px}
+.article-search input,.article-filter-label select{width:100%;min-height:46px;padding:11px 13px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--text);font:13px Manrope,Arial,sans-serif}
+.article-filter-label{display:flex;flex-direction:column;gap:5px;font:10px 'DM Mono',monospace;letter-spacing:.5px;color:var(--muted)}
+.article-result-count{font-size:11px;color:var(--muted);margin:12px 0}
+.article-results-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.article-result-card{display:flex;flex-direction:column;align-items:flex-start;min-height:190px;padding:20px;background:#fff;border:1px solid var(--line);border-radius:8px;transition:.2s}
+.article-result-card:hover{transform:translateY(-3px);border-color:#79b9a0;box-shadow:0 12px 28px #12345a12}
+.article-result-card h3{font-size:16px;line-height:1.4;margin:12px 0 7px}
+.article-result-card p{font-size:12px;color:var(--muted);margin:0 0 14px}
+.article-result-card .text-link{font-size:11px;font-weight:800;margin-top:auto}
+.article-pagination{display:flex;align-items:center;justify-content:center;gap:8px;margin:28px 0 0}
+.article-pagination[hidden]{display:none}
+.pagination-button,.pagination-number{min-width:38px;min-height:38px;padding:8px 12px;border:1px solid var(--line);border-radius:5px;background:#fff;color:var(--blue);font:12px Manrope,sans-serif;cursor:pointer}
+.pagination-button:disabled{opacity:.4;cursor:not-allowed}
+.pagination-number[aria-current="page"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.pagination-numbers{display:flex;gap:6px}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:850px){.article-results-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.article-controls{grid-template-columns:1fr}.article-results-grid{grid-template-columns:1fr}.article-pagination{gap:4px;flex-wrap:wrap}.pagination-button,.pagination-number{min-width:34px;padding:7px 9px}}
