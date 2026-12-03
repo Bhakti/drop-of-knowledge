@@ -78,7 +78,7 @@ permalink: /blogs/
           {% elsif post.content contains "05 / FORWARD DEPLOYED" %}{% assign pillar = "forward-deployed-engineering" %}
           {% elsif post.content contains "06 / LEADERSHIP" or post.content contains "LEADERSHIP &amp; MINDSET" %}{% assign pillar = "leadership-and-mindset" %}
           {% endif %}
-          <a class="article-result-card" href="{{ post.url | relative_url }}" data-title="{{ post.title | escape }}" data-search="{{ post.title | append: ' ' | append: post.description | strip_html | escape }}" data-pillar="{{ pillar }}">
+          <a class="article-result-card" href="{{ post.url | relative_url }}" data-title="{{ post.title | escape }}" data-search="{{ post.title | append: ' ' | append: post.description | append: ' ' | append: post.content | strip_html | strip_newlines | escape }}" data-pillar="{{ pillar }}">
             <span class="domain-label">{{ pillar | replace: '-', ' ' | upcase }}</span>
             <h3>{{ post.title | escape }}</h3>
             {% if post.description %}<p>{{ post.description | strip_html | escape }}</p>{% endif %}
