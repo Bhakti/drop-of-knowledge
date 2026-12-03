@@ -7,11 +7,15 @@ permalink: /blogs/discipline-the-quiet-advantage/
 
 <article class="page-shell">
   <p class="eyebrow">06 / LEADERSHIP &amp; MINDSET</p>
-  <figure class="article-cover" style="margin: 2rem 0; overflow: hidden; border-radius: 16px;">
-    <img src="{{ '/assets/images/discipline-and-consistency.jpg' | relative_url }}" alt="A visual tribute to the value of discipline and consistency" loading="eager" style="display: block; width: 100%; height: auto;">
-  </figure>
   <h1 class="page-title">Discipline: The Quiet Advantage That Sets Us Apart<span>.</span></h1>
   <p class="page-lede">We don't always need to be the smartest or the most naturally gifted person in the room. Sometimes, the real difference comes from the discipline to keep showing up.</p>
+
+  <figure class="article-hero" style="margin: 2rem 0 2.5rem;">
+    <img src="{{ '/assets/images/discipline-and-consistency.jpg' | relative_url }}"
+         alt="An illustration representing discipline and consistency."
+         loading="lazy"
+         style="display:block;width:100%;height:auto;max-width:100%;object-fit:contain;">
+  </figure>
 
   <blockquote class="article-highlight"><strong>We don't have to be smarter than the rest. We have to be more disciplined than the rest.</strong></blockquote>
 
