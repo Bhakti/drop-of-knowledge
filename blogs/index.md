@@ -9,7 +9,7 @@ permalink: /blogs/
   <h1 class="page-title">Blogs<span>.</span></h1>
   <p class="page-lede">Perspectives, practical insights and lessons across AI, modern engineering, system design, enterprise architecture, forward deployed delivery, leadership and personal growth.</p>
   <section class="section latest-thoughts" id="latest-thoughts">
-    <p class="eyebrow">FRESH PERSPECTIVES</p><h2>Latest Thoughts<span>.</span></h2>
+    <p class="eyebrow">FRESH PERSPECTIVES</p><h2>Latest Drops<span>.</span></h2>
     <p class="section-lede">Start with the newest ideas and reflections, then explore the collections below.</p>
     <div class="latest-grid">
       <a class="latest-card" href="{{ '/blogs/discipline-the-quiet-advantage/' | relative_url }}"><span class="domain-label">LEADERSHIP &amp; MINDSET</span><h3>Discipline: The Quiet Advantage That Sets Us Apart</h3><p>Consistency, self-leadership and the quiet power of showing up.</p><span class="text-link">Read thought →</span></a>
