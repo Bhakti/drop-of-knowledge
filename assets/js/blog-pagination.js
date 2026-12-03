@@ -32,7 +32,7 @@
     });
   }
 
-  function updateUrl() {
+  function updateUrl(pushHistory) {
     const nextParams = new URLSearchParams();
     if (currentPage > 1) nextParams.set('page', currentPage);
     if (search.value.trim()) nextParams.set('q', search.value.trim());
@@ -40,10 +40,10 @@
     if (sort.value !== 'az') nextParams.set('sort', sort.value);
     const query = nextParams.toString();
     const url = window.location.pathname + (query ? '?' + query : '') + window.location.hash;
-    window.history.replaceState({}, '', url);
+    if (pushHistory) window.history.pushState({}, '', url);\n    else window.history.replaceState({}, '', url);
   }
 
-  function render(fromHistory) {
+  function render(fromHistory, pushHistory) {
     const visible = filteredCards();
     const totalPages = Math.max(1, Math.ceil(visible.length / pageSize));
     currentPage = Math.min(Math.max(1, currentPage), totalPages);
@@ -68,19 +68,19 @@
         button.textContent = page;
         button.setAttribute('aria-label', 'Page ' + page);
         if (page === currentPage) button.setAttribute('aria-current', 'page');
-        button.addEventListener('click', () => { currentPage = page; render(false); });
+        button.addEventListener('click', () => { currentPage = page; render(false, true); });
         pageNumbers.appendChild(button);
       }
     }
-    if (!fromHistory) updateUrl();
+    if (!fromHistory) updateUrl(Boolean(pushHistory));
   }
 
   function resetAndRender() { currentPage = 1; render(false); }
   search.addEventListener('input', resetAndRender);
   pillar.addEventListener('change', resetAndRender);
   sort.addEventListener('change', resetAndRender);
-  previous.addEventListener('click', () => { currentPage -= 1; render(false); });
-  next.addEventListener('click', () => { currentPage += 1; render(false); });
+  previous.addEventListener('click', () => { currentPage -= 1; render(false, true); });
+  next.addEventListener('click', () => { currentPage += 1; render(false, true); });
   window.addEventListener('popstate', () => {
     const state = new URLSearchParams(window.location.search);
     search.value = state.get('q') || '';
