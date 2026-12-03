@@ -11,3 +11,17 @@
 .page-shell figure{max-width:680px;margin-left:auto;margin-right:auto;}
 .page-shell figure img{display:block;width:100%;max-width:560px !important;max-height:360px;height:auto;object-fit:contain;margin:0 auto;}
 @media(max-width:600px){.page-shell figure img{max-height:280px;}}
+
+
+/* Latest thoughts: a clear, cross-pillar editorial feed */
+.latest-thoughts .section-heading{align-items:end}
+.latest-thoughts .section-heading h2,.latest-thoughts>h2{font-size:30px;letter-spacing:-1px;margin:0}
+.latest-thoughts h2 span{color:var(--green)}
+.latest-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.latest-card{display:flex;flex-direction:column;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px;min-height:205px;transition:.2s}
+.latest-card:hover{transform:translateY(-3px);border-color:#79b9a0;box-shadow:0 12px 28px #12345a12}
+.latest-card h3{font-size:17px;line-height:1.4;margin:13px 0 8px}
+.latest-card p{font-size:12px;color:var(--muted);margin:0 0 16px}
+.latest-card .text-link{font-size:11px;font-weight:800;margin-top:auto}
+@media(max-width:850px){.latest-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.latest-grid{grid-template-columns:1fr}.site-header nav{gap:10px;font-size:9px}}
