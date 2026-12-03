@@ -8,6 +8,18 @@ permalink: /blogs/
   <p class="eyebrow">THE IDEAS JOURNAL</p>
   <h1 class="page-title">Blogs<span>.</span></h1>
   <p class="page-lede">Perspectives, practical insights and lessons across AI, modern engineering, system design, enterprise architecture, forward deployed delivery, leadership and personal growth.</p>
+  <section class="section latest-thoughts" id="latest-thoughts">
+    <p class="eyebrow">FRESH PERSPECTIVES</p><h2>Latest Thoughts<span>.</span></h2>
+    <p class="section-lede">Start with the newest ideas and reflections, then explore the collections below.</p>
+    <div class="latest-grid">
+      <a class="latest-card" href="{{ '/blogs/discipline-the-quiet-advantage/' | relative_url }}"><span class="domain-label">LEADERSHIP &amp; MINDSET</span><h3>Discipline: The Quiet Advantage That Sets Us Apart</h3><p>Consistency, self-leadership and the quiet power of showing up.</p><span class="text-link">Read thought →</span></a>
+      <a class="latest-card" href="{{ '/blogs/be-valuable-not-available/' | relative_url }}"><span class="domain-label">LEADERSHIP &amp; MINDSET</span><h3>Be Valuable, Not Available</h3><p>Protecting your time, energy and priorities.</p><span class="text-link">Read thought →</span></a>
+      <a class="latest-card" href="{{ '/blogs/life-is-a-staircase/' | relative_url }}"><span class="domain-label">LEADERSHIP &amp; MINDSET</span><h3>Life Is a Staircase</h3><p>Experience, experiment and expectation — one step at a time.</p><span class="text-link">Read thought →</span></a>
+      <a class="latest-card" href="{{ '/blogs/its-okay-to-rest-during-the-storms-of-life/' | relative_url }}"><span class="domain-label">LEADERSHIP &amp; MINDSET</span><h3>It’s Okay to Rest During the Storms of Life</h3><p>Why rest can be part of resilience.</p><span class="text-link">Read thought →</span></a>
+      <a class="latest-card" href="{{ '/blogs/what-is-forward-deployed-engineering/' | relative_url }}"><span class="domain-label">FORWARD DEPLOYED ENGINEERING</span><h3>What Is Forward Deployed Engineering?</h3><p>Why, where, how and who — plus a path into the role.</p><span class="text-link">Read article →</span></a>
+      <a class="latest-card" href="{{ '/blogs/what-is-ai-engineering/' | relative_url }}"><span class="domain-label">AI ENGINEERING</span><h3>What Is AI Engineering?</h3><p>From prompt experiments to dependable AI applications.</p><span class="text-link">Read article →</span></a>
+    </div>
+  </section>
   <div class="content-grid">
     <article class="content-card"><span class="domain-label">01 / ARTIFICIAL INTELLIGENCE</span><h2>Artificial Intelligence</h2><p>AI foundations, Generative AI, LLMs, RAG, agentic AI, evaluation and responsible AI.</p><a class="text-link" href="#artificial-intelligence">Explore AI articles →</a></article>
     <article class="content-card"><span class="domain-label">02 / AI ENGINEERING</span><h2>AI Engineering</h2><p>Building AI applications, agents, orchestration workflows, evaluation pipelines and production systems.</p><a class="text-link" href="#ai-engineering">Explore AI engineering articles →</a></article>
