@@ -41,4 +41,57 @@ permalink: /blogs/
     <article class="content-card"><span class="domain-label">REFLECTION / SELF-LEADERSHIP</span><h3><a href="{{ '/blogs/discipline-the-quiet-advantage/' | relative_url }}">Discipline: The Quiet Advantage That Sets Us Apart</a></h3><p>A reflection on consistency, self-leadership and the quiet power of discipline in personal growth and leadership.</p><a class="text-link" href="{{ '/blogs/discipline-the-quiet-advantage/' | relative_url }}">Read the article →</a></article>
     <article class="content-card"><span class="domain-label">REFLECTION / RESILIENCE</span><h3><a href="{{ '/blogs/its-okay-to-rest-during-the-storms-of-life/' | relative_url }}">It’s Okay to Rest During the Storms of Life</a></h3><p>A reminder that pausing during difficult seasons is not giving up. Rest, protect your energy and trust that you can begin again.</p><a class="text-link" href="{{ '/blogs/its-okay-to-rest-during-the-storms-of-life/' | relative_url }}">Read the article →</a></article>
   </section>
+
+  <section class="section article-library" id="all-articles">
+    <p class="eyebrow">THE ARTICLE LIBRARY</p>
+    <h2>Explore all articles<span>.</span></h2>
+    <p class="section-lede">Search the collection or narrow it down to a knowledge pillar.</p>
+    <div class="article-controls">
+      <label class="article-search"><span class="visually-hidden">Search articles</span><input id="article-search" type="search" placeholder="Search articles by title or keyword..." autocomplete="off"></label>
+      <label class="article-filter-label">Pillar
+        <select id="article-pillar">
+          <option value="all">All pillars</option>
+          <option value="artificial-intelligence">Artificial Intelligence</option>
+          <option value="ai-engineering">AI Engineering</option>
+          <option value="ai-system-design">AI System Design &amp; Cloud Native Architecture</option>
+          <option value="enterprise-ai-architecture">Enterprise AI Architecture</option>
+          <option value="forward-deployed-engineering">Forward Deployed Engineering</option>
+          <option value="leadership-and-mindset">Leadership &amp; Mindset</option>
+        </select>
+      </label>
+      <label class="article-filter-label">Sort
+        <select id="article-sort">
+          <option value="az">Title: A–Z</option>
+          <option value="za">Title: Z–A</option>
+        </select>
+      </label>
+    </div>
+    <p class="article-result-count" id="article-result-count" aria-live="polite"></p>
+    <div class="article-results-grid" id="article-results">
+      {% assign blog_pages = site.pages | where_exp: "item", "item.url contains '/blogs/'" | sort: "title" %}
+      {% for post in blog_pages %}
+        {% if post.url != '/blogs/' and post.title %}
+          {% assign pillar = "artificial-intelligence" %}
+          {% if post.content contains "02 / AI ENGINEERING" %}{% assign pillar = "ai-engineering" %}
+          {% elsif post.content contains "03 / AI SYSTEM DESIGN" or post.content contains "SYSTEM DESIGN &amp; CLOUD" %}{% assign pillar = "ai-system-design" %}
+          {% elsif post.content contains "04 / ENTERPRISE" %}{% assign pillar = "enterprise-ai-architecture" %}
+          {% elsif post.content contains "05 / FORWARD DEPLOYED" %}{% assign pillar = "forward-deployed-engineering" %}
+          {% elsif post.content contains "06 / LEADERSHIP" or post.content contains "LEADERSHIP &amp; MINDSET" %}{% assign pillar = "leadership-and-mindset" %}
+          {% endif %}
+          <a class="article-result-card" href="{{ post.url | relative_url }}" data-title="{{ post.title | escape }}" data-search="{{ post.title | append: ' ' | append: post.description | strip_html | escape }}" data-pillar="{{ pillar }}">
+            <span class="domain-label">{{ pillar | replace: '-', ' ' | upcase }}</span>
+            <h3>{{ post.title | escape }}</h3>
+            {% if post.description %}<p>{{ post.description | strip_html | escape }}</p>{% endif %}
+            <span class="text-link">Read article →</span>
+          </a>
+        {% endif %}
+      {% endfor %}
+    </div>
+    <nav class="article-pagination" id="article-pagination" aria-label="Article pages" hidden>
+      <button type="button" id="article-prev" class="pagination-button">← Previous</button>
+      <div id="article-page-numbers" class="pagination-numbers" aria-label="Page numbers"></div>
+      <button type="button" id="article-next" class="pagination-button">Next →</button>
+    </nav>
+  </section>
+  <script src="{{ '/assets/js/blog-pagination.js' | relative_url }}" defer></script>
 </section>
