@@ -10,6 +10,14 @@ permalink: /blogs/its-okay-to-rest-during-the-storms-of-life/
   <h1 class="page-title">It’s Okay to Rest During the Storms of Life<span>.</span></h1>
   <p class="page-lede">You don't have to keep flying through every storm. Sometimes, the wisest thing you can do is find shelter, take a breath and give yourself time to recover.</p>
 
+  <figure class="article-hero" style="margin: 2rem 0 2.5rem;">
+    <img src="{{ '/assets/images/butterfly_rest_during_storm.png' | relative_url }}"
+         alt="A woman with butterfly wings resting under shelter as rain falls and a storm moves through the sky, symbolising rest and resilience."
+         loading="lazy"
+         style="display:block;width:100%;height:auto;max-width:760px;max-height:520px;object-fit:contain;margin:0 auto;">
+    <figcaption>Even butterflies find shelter during the rain. Rest, protect your wings, and trust that you will fly again.</figcaption>
+  </figure>
+
   <blockquote class="article-highlight"><strong>It's okay to rest during the storms of life. You'll fly again when it's over.</strong></blockquote>
 
   <p>I came across a beautiful thought recently: when it rains, butterflies find a place to rest. Their delicate wings can be affected by the rain, so instead of continuing to fly, they seek shelter and wait for the weather to pass.</p>
