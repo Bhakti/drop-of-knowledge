@@ -7,10 +7,10 @@ permalink: /blogs/courage-to-grow-despite-fear/
 
 <article class="page-shell">
   <p class="eyebrow">06 / LEADERSHIP &amp; MINDSET</p>
+  <h1 class="page-title">Courage Is Choosing to Grow Despite Fear<span>.</span></h1>
   <figure class="article-cover" style="margin: 2rem 0; overflow: hidden; border-radius: 16px;">
     <img src="{{ '/assets/images/courage-to-grow-despite-fear.jpg' | relative_url }}" alt="A woman taking a quiet moment on a mountain at sunrise — courage to grow despite fear" loading="eager" style="display: block; width: 100%; height: auto;">
   </figure>
-  <h1 class="page-title">Courage Is Choosing to Grow Despite Fear<span>.</span></h1>
   <p class="page-lede">Growth begins when we stop waiting for fear to disappear and start moving forward despite it.</p>
   <blockquote class="article-highlight"><strong>Courage is not the absence of fear, but the decision to grow despite it.</strong></blockquote>
 
