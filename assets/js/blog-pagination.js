@@ -24,7 +24,7 @@
     const term = search.value.trim().toLocaleLowerCase();
     return cards.filter(card => {
       const matchesText = !term || (card.dataset.search + ' ' + card.dataset.title).toLocaleLowerCase().includes(term);
-      const matchesPillar = pillar.value === 'all' || card.dataset.pillar === pillar.value;
+      const matchesPillar = pillar.value === 'all' || card.dataset.pillar.split('|').includes(pillar.value);
       return matchesText && matchesPillar;
     }).sort((a, b) => {
       const comparison = a.dataset.title.localeCompare(b.dataset.title);
