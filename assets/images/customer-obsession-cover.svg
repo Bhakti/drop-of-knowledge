@@ -1,49 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
-<title id="title">Customer Obsession — the leadership mindset that starts with the customer</title>
-<desc id="desc">A customer-first leadership infographic showing five principles: start with the customer, work backwards, earn trust, think long-term and continuously improve.</desc>
+<title id="title">Customer-centric thinking: a timeless leadership principle</title>
+<desc id="desc">A universal leadership infographic about understanding people, working backwards from outcomes, earning trust, thinking long-term and continuous improvement.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e7f7ff"/><stop offset=".55" stop-color="#f8fbff"/><stop offset="1" stop-color="#cceeff"/></linearGradient>
-  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06a9d7"/><stop offset="1" stop-color="#075a9a"/></linearGradient>
-  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10b99c"/><stop offset="1" stop-color="#087c76"/></linearGradient>
-  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#174a70" flood-opacity=".14"/></filter>
+ <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dff6ff"/><stop offset=".55" stop-color="#f7fbff"/><stop offset="1" stop-color="#b7e8f0"/></linearGradient>
+ <linearGradient id="sea" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#07538a"/><stop offset="1" stop-color="#087d91"/></linearGradient>
+ <linearGradient id="hill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b9d9b"/><stop offset="1" stop-color="#075b78"/></linearGradient>
+ <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#174a70" flood-opacity=".15"/></filter>
 </defs>
-<rect width="1440" height="900" rx="32" fill="url(#bg)"/>
-<circle cx="1190" cy="105" r="190" fill="#fff" opacity=".36"/><circle cx="100" cy="800" r="220" fill="#7edcf0" opacity=".18"/>
-<path d="M0 780 Q330 710 650 785 T1440 770 V900 H0Z" fill="#073c70"/>
-<path d="M0 810 Q350 730 700 815 T1440 795" fill="none" stroke="#08b8d4" stroke-width="18" opacity=".85"/>
-<g font-family="Inter,Arial,sans-serif" fill="#08284a">
-  <path d="M76 74 C76 45 111 15 111 15 C111 15 146 45 146 74 C146 99 130 116 111 116 C92 116 76 99 76 74Z" fill="url(#blue)"/>
-  <path d="M88 78 Q110 60 134 78 Q111 100 88 78Z" fill="#fff" opacity=".9"/>
-  <text x="168" y="66" font-size="34" font-weight="750">Drop of Knowledge</text>
-  <rect x="510" y="35" width="290" height="56" rx="28" fill="url(#teal)"/>
-  <text x="655" y="71" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">LEADERSHIP &amp; MINDSET</text>
-  <text x="1350" y="65" font-size="20" font-style="italic" text-anchor="end" fill="#075a9a">Learn • Reflect • Grow</text>
-  <text x="76" y="205" font-size="76" font-weight="800" letter-spacing="-2">Customer Obsession</text>
-  <text x="80" y="265" font-size="38" font-weight="600" fill="#087c9f">The leadership mindset that starts with the customer</text>
-  <path d="M80 294 H620" stroke="#10b8c9" stroke-width="5" stroke-linecap="round"/>
-  <text x="80" y="350" font-size="25" fill="#173b5d">The best products and services begin with understanding people,</text>
-  <text x="80" y="387" font-size="25" fill="#173b5d">solving meaningful problems and earning trust — one experience at a time.</text>
+<rect width="1440" height="900" rx="30" fill="url(#sky)"/>
+<circle cx="1040" cy="310" r="175" fill="#ffe8a8" opacity=".72"/>
+<path d="M0 600L240 410 400 560 610 330 850 590 1040 380 1260 570 1440 430V900H0Z" fill="#8ccbd8" opacity=".38"/>
+<path d="M0 680L250 500 430 670 690 430 900 680 1120 500 1440 680V900H0Z" fill="url(#hill)"/>
+<path d="M0 755Q260 700 520 760T1040 748T1440 730V900H0Z" fill="#073d69"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <path d="M64 67C64 40 101 12 101 12S138 40 138 67C138 93 121 111 101 111S64 93 64 67Z" fill="#087bb2"/>
+ <path d="M77 73Q101 51 125 73Q101 96 77 73Z" fill="#fff"/>
+ <text x="158" y="61" font-size="34" font-weight="700" fill="#07538a">Drop of Knowledge</text>
+ <rect x="500" y="31" width="310" height="54" rx="27" fill="#087f82"/>
+ <text x="655" y="66" font-size="22" font-weight="700" text-anchor="middle" fill="#fff">LEADERSHIP &amp; MINDSET</text>
+ <text x="1360" y="64" font-size="21" font-style="italic" text-anchor="end" fill="#07538a">Learn • Reflect • Grow</text>
+ <text x="65" y="205" font-size="72" font-weight="800" fill="#09294b">Customer-Centric Thinking</text>
+ <text x="70" y="263" font-size="36" font-style="italic" fill="#087f9a">The foundation of great leadership and architecture</text>
+ <path d="M70 290H590" stroke="#0a9db1" stroke-width="5" stroke-linecap="round"/>
+ <text x="70" y="355" font-size="27" fill="#153b5b">Understand people. Work backwards from meaningful outcomes.</text>
+ <text x="70" y="395" font-size="27" fill="#153b5b">Build solutions that earn trust and create lasting value.</text>
 </g>
 <g filter="url(#shadow)">
-  <circle cx="370" cy="590" r="160" fill="#fff" stroke="#f3c969" stroke-width="7"/>
-  <circle cx="370" cy="525" r="34" fill="url(#blue)"/><circle cx="302" cy="550" r="23" fill="#0b8fba"/><circle cx="438" cy="550" r="23" fill="#0b8fba"/>
-  <path d="M292 635 Q292 572 370 572 Q448 572 448 635Z" fill="url(#blue)"/>
-  <path d="M250 635 Q250 590 302 590 Q330 590 344 613 L344 635Z" fill="#10a5c9"/>
-  <path d="M396 635 Q410 590 438 590 Q490 590 490 635Z" fill="#10a5c9"/>
-  <text x="370" y="686" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="31" font-weight="800" fill="#08284a">CUSTOMER FIRST</text>
+ <rect x="850" y="300" width="520" height="440" rx="26" fill="#fff" opacity=".96"/>
+ <rect x="850" y="300" width="520" height="66" rx="26" fill="#075b86"/>
+ <text x="1110" y="343" font-family="Arial" font-size="29" font-weight="700" text-anchor="middle" fill="#fff">Five principles to practise</text>
+ <g font-family="Arial" fill="#0b2c4b">
+  <circle cx="900" cy="415" r="23" fill="#0785bd"/><text x="900" y="423" font-size="22" text-anchor="middle" fill="#fff" font-weight="700">1</text><text x="942" y="411" font-size="24" font-weight="700">Understand needs</text><text x="942" y="439" font-size="18">Listen to people and learn their context.</text>
+  <circle cx="900" cy="490" r="23" fill="#0a9588"/><text x="900" y="498" font-size="22" text-anchor="middle" fill="#fff" font-weight="700">2</text><text x="942" y="486" font-size="24" font-weight="700">Work backwards</text><text x="942" y="514" font-size="18">Start with the outcome, not the solution.</text>
+  <circle cx="900" cy="565" r="23" fill="#0785bd"/><text x="900" y="573" font-size="22" text-anchor="middle" fill="#fff" font-weight="700">3</text><text x="942" y="561" font-size="24" font-weight="700">Earn trust</text><text x="942" y="589" font-size="18">Be reliable, transparent and accountable.</text>
+  <circle cx="900" cy="640" r="23" fill="#0a9588"/><text x="900" y="648" font-size="22" text-anchor="middle" fill="#fff" font-weight="700">4</text><text x="942" y="636" font-size="24" font-weight="700">Think long-term</text><text x="942" y="664" font-size="18">Balance today's needs with lasting value.</text>
+  <circle cx="900" cy="710" r="23" fill="#0785bd"/><text x="900" y="718" font-size="22" text-anchor="middle" fill="#fff" font-weight="700">5</text><text x="942" y="706" font-size="24" font-weight="700">Keep improving</text><text x="942" y="734" font-size="18">Learn, adapt and measure real outcomes.</text>
+ </g>
 </g>
-<g font-family="Inter,Arial,sans-serif">
-  <rect x="640" y="330" width="710" height="420" rx="28" fill="#fff" opacity=".94" filter="url(#shadow)"/>
-  <text x="690" y="390" font-size="30" font-weight="800" fill="#08284a">Five habits of customer-obsessed leaders</text>
-  <g font-size="23" fill="#173b5d">
-    <circle cx="710" cy="455" r="22" fill="url(#blue)"/><text x="710" y="463" fill="#fff" font-weight="800" text-anchor="middle">1</text><text x="755" y="463" font-weight="750" fill="#08284a">Start with the customer</text><text x="755" y="493" font-size="19">Understand real needs before designing solutions.</text>
-    <circle cx="710" cy="535" r="22" fill="url(#teal)"/><text x="710" y="543" fill="#fff" font-weight="800" text-anchor="middle">2</text><text x="755" y="543" font-weight="750" fill="#08284a">Work backwards</text><text x="755" y="573" font-size="19">Define the customer problem before writing code.</text>
-    <circle cx="710" cy="615" r="22" fill="url(#blue)"/><text x="710" y="623" fill="#fff" font-weight="800" text-anchor="middle">3</text><text x="755" y="623" font-weight="750" fill="#08284a">Earn customer trust</text><text x="755" y="653" font-size="19">Make decisions that genuinely benefit customers.</text>
-    <circle cx="1080" cy="455" r="22" fill="url(#teal)"/><text x="1080" y="463" fill="#fff" font-weight="800" text-anchor="middle">4</text><text x="1120" y="463" font-weight="750" fill="#08284a">Think long-term</text><text x="1120" y="493" font-size="19">Create sustainable value.</text>
-    <circle cx="1080" cy="535" r="22" fill="url(#blue)"/><text x="1080" y="543" fill="#fff" font-weight="800" text-anchor="middle">5</text><text x="1120" y="543" font-weight="750" fill="#08284a">Keep improving</text><text x="1120" y="573" font-size="19">Learn, iterate and raise the bar.</text>
-  </g>
-  <text x="690" y="710" font-size="23" font-weight="800" fill="#087c76">When the customer wins, everyone wins.</text>
+<g fill="#fff" font-family="Arial">
+ <text x="75" y="830" font-size="33" font-style="italic" font-weight="700">Build solutions that matter to people.</text>
+ <text x="1360" y="870" font-size="18" text-anchor="end" fill="#d7f4ff">bhakti.github.io/drop-of-knowledge</text>
 </g>
-<text x="76" y="858" font-family="Inter,Arial,sans-serif" font-size="20" fill="#fff">Start with the customer. Work backwards. Earn trust.</text>
-<text x="1350" y="858" font-family="Inter,Arial,sans-serif" font-size="19" fill="#d8f4ff" text-anchor="end">bhakti.github.io/drop-of-knowledge</text>
 </svg>
