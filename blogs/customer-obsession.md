@@ -9,7 +9,7 @@ primary_pillar: leadership-and-mindset
 <article class="page-shell">
   <p class="eyebrow">06 / LEADERSHIP &amp; MINDSET</p>
   <figure class="article-cover" style="margin: 2rem 0; overflow: hidden; border-radius: 16px;">
-    <img src="{{ '/assets/images/customer-obsession-cover.jpg' | relative_url }}" alt="Customer Obsession — a leadership mindset that puts the customer first" loading="eager" style="display: block; width: 100%; height: auto;">
+    <img src="{{ '/assets/images/customer-obsession-cover.svg' | relative_url }}" alt="Customer Obsession — a leadership mindset that puts the customer first" loading="eager" style="display: block; width: 100%; height: auto;">
   </figure>
   <h1 class="page-title">Customer Obsession<span>.</span></h1>
   <p class="page-lede">The strongest products, services and organisations are not built by starting with technology. They are built by understanding people, solving meaningful problems and earning trust — one experience at a time.</p>
