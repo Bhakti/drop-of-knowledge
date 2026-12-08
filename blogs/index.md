@@ -18,6 +18,25 @@ permalink: /blogs/
     {% endfor %}
   </div>
   </section>
+
+  <section class="section topic-discovery" id="explore-topics">
+    <div class="section-heading"><div><p class="eyebrow">FOLLOW YOUR CURIOSITY</p><h2>Explore by topic<span>.</span></h2><p class="section-lede">Find related ideas across the six knowledge pillars.</p></div></div>
+    <div class="topic-tags">
+      <a class="topic-tag" href="{{ '/blogs/?q=Agentic%20AI' | relative_url }}">Agentic AI</a>
+      <a class="topic-tag" href="{{ '/blogs/?q=Generative%20AI' | relative_url }}">Generative AI</a>
+      <a class="topic-tag" href="{{ '/blogs/?q=LLM%20RAG' | relative_url }}">LLMs &amp; RAG</a>
+      <a class="topic-tag" href="{{ '/blogs/?q=MCP' | relative_url }}">MCP</a>
+      <a class="topic-tag" href="{{ '/blogs/?q=AI%20Architecture' | relative_url }}">AI Architecture</a>
+      <a class="topic-tag" href="{{ '/blogs/?q=Cloud%20Native' | relative_url }}">Cloud Native</a>
+      <a class="topic-tag" href="{{ '/blogs/?q=System%20Design' | relative_url }}">System Design</a>
+      <a class="topic-tag" href="{{ '/blogs/?q=Forward%20Deployed%20Engineering' | relative_url }}">Forward Deployed Engineering</a>
+      <a class="topic-tag" href="{{ '/blogs/?q=Banking' | relative_url }}">Banking &amp; Digital Onboarding</a>
+      <a class="topic-tag" href="{{ '/blogs/?q=Leadership' | relative_url }}">Technology Leadership</a>
+      <a class="topic-tag" href="{{ '/blogs/?q=Career%20Growth' | relative_url }}">Career Growth</a>
+      <a class="topic-tag" href="{{ '/blogs/?q=Personal%20Growth' | relative_url }}">Personal Growth</a>
+    </div>
+  </section>
+  
   <div class="content-grid">
     <article class="content-card"><span class="domain-label">01 / ARTIFICIAL INTELLIGENCE</span><h2>Artificial Intelligence</h2><p>AI foundations, Generative AI, LLMs, RAG, agentic AI, evaluation and responsible AI.</p><a class="text-link" href="#artificial-intelligence">Explore AI articles →</a></article>
     <article class="content-card"><span class="domain-label">02 / AI ENGINEERING</span><h2>AI Engineering</h2><p>Building AI applications, agents, orchestration workflows, evaluation pipelines and production systems.</p><a class="text-link" href="#ai-engineering">Explore AI engineering articles →</a></article>
