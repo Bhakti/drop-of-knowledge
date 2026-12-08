@@ -126,18 +126,6 @@ pillars:
   </ul>
   <p>In banking, critical activities such as credit approval, customer eligibility, payments and regulatory decisions need authorised systems, validated business rules, auditability and appropriate human oversight. An LLM can assist with language-intensive work, but should not bypass the controls governing these decisions.</p>
 
-  <h2>9. What should you learn next?</h2>
-  <p>Understanding LLM fundamentals creates a strong foundation for the wider Generative AI ecosystem. A practical learning sequence is:</p>
-  <ol>
-    <li><strong>Generative AI foundations:</strong> AI, machine learning, deep learning and generative models.</li>
-    <li><strong>LLM architecture:</strong> tokenisation, embeddings, Transformers, attention and inference.</li>
-    <li><strong>Prompt engineering:</strong> instructions, context, examples and structured outputs.</li>
-    <li><strong>RAG:</strong> retrieval pipelines, chunking, ranking and grounded generation.</li>
-    <li><strong>Vector search:</strong> embeddings, similarity search and vector databases.</li>
-    <li><strong>Agentic AI:</strong> tool use, orchestration, state, verification and human approval.</li>
-    <li><strong>Enterprise AI architecture:</strong> identity, security, governance, observability, resilience and responsible deployment.</li>
-  </ol>
-
   <h2>A thought to carry forward</h2>
   <p>The next time you ask an AI assistant a question, remember the journey behind the screen. Your text becomes tokens. Tokens become numerical representations. Transformer layers process context and relationships. The model predicts one token after another until a response takes shape.</p>
   <blockquote><strong>The real opportunity is not simply to generate words. It is to understand the technology well enough to build useful, trustworthy and responsible solutions with it.</strong></blockquote>
