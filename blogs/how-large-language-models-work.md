@@ -5,6 +5,7 @@ description: "A visual, step-by-step guide to how Large Language Models work —
 permalink: /blogs/how-large-language-models-work/
 date: 2026-12-08
 primary_pillar: artificial-intelligence
+latest_pillar: "Artificial Intelligence"
 pillars:
   - artificial-intelligence
 ---
