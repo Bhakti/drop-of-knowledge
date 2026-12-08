@@ -3,6 +3,8 @@ layout: default
 title: "The Old Tree and the Young Flower: Your Strength Is Not Your Only Value"
 description: "A reflection on resilience, individuality and the different ways we create meaningful impact."
 permalink: /blogs/the-old-tree-and-the-young-flower/
+date: 2026-12-08T06:24:50Z
+latest_pillar: "Leadership & Mindset"
 ---
 
 <article class="page-shell">
