@@ -4,6 +4,8 @@ title: "Customer-Centric Thinking: The Foundation of Great Leadership and Archit
 description: "A timeless leadership and architecture mindset: understand people, work backwards from meaningful outcomes, earn trust and create lasting value."
 permalink: /blogs/customer-obsession/
 primary_pillar: leadership-and-mindset
+date: 2026-12-05T14:16:21Z
+latest_pillar: "Leadership & Mindset"
 ---
 
 <article class="page-shell">
