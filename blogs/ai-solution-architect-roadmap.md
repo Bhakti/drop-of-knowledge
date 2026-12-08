@@ -9,6 +9,8 @@ pillars:
   - ai-engineering
   - enterprise-ai-architecture
   - artificial-intelligence
+date: 2026-12-06T07:23:28Z
+latest_pillar: "AI & Cloud-Native System Architecture"
 ---
 
 <article class="page-shell">
