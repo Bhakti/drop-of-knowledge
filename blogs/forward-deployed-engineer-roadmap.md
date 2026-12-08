@@ -9,6 +9,8 @@ pillars:
   - ai-engineering
   - ai-system-design
   - enterprise-ai-architecture
+date: 2026-12-06T06:53:30Z
+latest_pillar: "Forward Deployed Engineering"
 ---
 
 <article class="page-shell">
