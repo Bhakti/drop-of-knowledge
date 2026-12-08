@@ -3,6 +3,8 @@ layout: default
 title: "Same Tree, Different Seasons: Growing Through Change"
 description: "A reflection on adaptability, resilience and self-leadership through life's changing seasons."
 permalink: /blogs/same-tree-different-seasons/
+date: 2026-12-07T16:13:41Z
+latest_pillar: "Leadership & Mindset"
 ---
 
 <article class="page-shell">
