@@ -3,6 +3,8 @@ layout: default
 title: "Me vs Me: The Most Important Competition in Life and Leadership"
 description: "A reflection on self-leadership, personal growth and why the most meaningful competition is becoming better than your previous self."
 permalink: /blogs/me-vs-me-the-most-important-competition/
+date: 2026-12-05T08:23:50Z
+latest_pillar: "Leadership & Mindset"
 ---
 
 <article class="page-shell">
