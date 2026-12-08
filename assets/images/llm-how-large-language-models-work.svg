@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">How Large Language Models work</title><desc id="desc">A visual flow from a prompt through tokenisation, embeddings, Transformer layers, next-token prediction and generated output, with a separate training loop.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="1" stop-color="#e6f2ff"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1675c8"/><stop offset="1" stop-color="#1450a0"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#16436b" flood-opacity=".12"/></filter>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#4b83b5"/></marker>
+ <style>
+ .h{font:700 34px Arial,sans-serif;fill:#103b68}.sub{font:16px Arial,sans-serif;fill:#56738f}.step{font:700 19px Arial,sans-serif;fill:#123f6c}.body{font:15px Arial,sans-serif;fill:#476783}.num{font:700 15px Arial,sans-serif;fill:#fff}.small{font:14px Arial,sans-serif;fill:#45637e}.white{fill:#fff}
+ </style>
+</defs>
+<rect width="1200" height="820" rx="28" fill="url(#bg)"/>
+<circle cx="1090" cy="80" r="100" fill="#d5eaff" opacity=".5"/><circle cx="100" cy="760" r="130" fill="#d5eaff" opacity=".45"/>
+<text x="600" y="62" text-anchor="middle" class="h">How Do Large Language Models Work?</text>
+<text x="600" y="94" text-anchor="middle" class="sub">From a human prompt to an AI-generated response</text>
+<!-- cards -->
+<g filter="url(#shadow)">
+ <rect x="42" y="150" width="165" height="172" rx="18" fill="#fff"/><rect x="226" y="150" width="165" height="172" rx="18" fill="#fff"/><rect x="410" y="150" width="165" height="172" rx="18" fill="#fff"/><rect x="594" y="150" width="165" height="172" rx="18" fill="#fff"/><rect x="778" y="150" width="165" height="172" rx="18" fill="#fff"/><rect x="962" y="150" width="196" height="172" rx="18" fill="#fff"/>
+</g>
+<g stroke="#4b83b5" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M208 236H220"/><path d="M392 236H404"/><path d="M576 236H588"/><path d="M760 236H772"/><path d="M944 236H956"/></g>
+<!-- 1 prompt icon -->
+<g transform="translate(91 178)"><rect x="0" y="0" width="68" height="46" rx="8" fill="#e5f2ff" stroke="#3a83c5" stroke-width="2"/><path d="M13 14h42M13 24h30M13 34h36" stroke="#2874b8" stroke-width="3" stroke-linecap="round"/></g>
+<circle cx="61" cy="168" r="15" fill="url(#blue)"/><text x="61" y="173" text-anchor="middle" class="num">1</text>
+<text x="124" y="252" text-anchor="middle" class="step">Input prompt</text><text x="124" y="278" text-anchor="middle" class="body">Your question</text><text x="124" y="298" text-anchor="middle" class="body">and context</text>
+<!-- 2 tokens -->
+<circle cx="245" cy="168" r="15" fill="url(#blue)"/><text x="245" y="173" text-anchor="middle" class="num">2</text>
+<g transform="translate(262 184)"><rect x="0" y="0" width="43" height="28" rx="6" fill="#d9edff" stroke="#3a83c5"/><rect x="48" y="0" width="43" height="28" rx="6" fill="#d9edff" stroke="#3a83c5"/><rect x="96" y="0" width="22" height="28" rx="6" fill="#d9edff" stroke="#3a83c5"/><text x="21" y="19" text-anchor="middle" class="small">LLM</text><text x="69" y="19" text-anchor="middle" class="small">works</text><text x="107" y="19" text-anchor="middle" class="small">.</text></g>
+<text x="308" y="252" text-anchor="middle" class="step">Tokenisation</text><text x="308" y="278" text-anchor="middle" class="body">Split text into</text><text x="308" y="298" text-anchor="middle" class="body">token IDs</text>
+<!-- 3 embeddings -->
+<circle cx="429" cy="168" r="15" fill="url(#blue)"/><text x="429" y="173" text-anchor="middle" class="num">3</text>
+<g transform="translate(444 180)" fill="#2b79bd"><rect x="0" y="0" width="12" height="43" rx="3"/><rect x="20" y="10" width="12" height="33" rx="3" opacity=".75"/><rect x="40" y="4" width="12" height="39" rx="3" opacity=".55"/><rect x="60" y="17" width="12" height="26" rx="3" opacity=".8"/><rect x="80" y="7" width="12" height="36" rx="3" opacity=".6"/></g>
+<text x="492" y="252" text-anchor="middle" class="step">Embeddings</text><text x="492" y="278" text-anchor="middle" class="body">Convert IDs into</text><text x="492" y="298" text-anchor="middle" class="body">vectors + position</text>
+<!-- 4 transformer -->
+<circle cx="613" cy="168" r="15" fill="url(#blue)"/><text x="613" y="173" text-anchor="middle" class="num">4</text>
+<g transform="translate(635 177)"><rect x="0" y="0" width="82" height="14" rx="5" fill="#cfe7ff" stroke="#3982bf"/><rect x="0" y="21" width="82" height="14" rx="5" fill="#9cccf4" stroke="#3982bf"/><rect x="0" y="42" width="82" height="14" rx="5" fill="#cfe7ff" stroke="#3982bf"/><path d="M41 14v7M41 35v7" stroke="#276da8" stroke-width="2"/></g>
+<text x="676" y="252" text-anchor="middle" class="step">Transformer</text><text x="676" y="278" text-anchor="middle" class="body">Self-attention +</text><text x="676" y="298" text-anchor="middle" class="body">feed-forward layers</text>
+<!-- 5 predict -->
+<circle cx="797" cy="168" r="15" fill="url(#blue)"/><text x="797" y="173" text-anchor="middle" class="num">5</text>
+<g transform="translate(815 183)"><rect x="0" y="0" width="104" height="10" rx="5" fill="#dceeff"/><rect x="0" y="0" width="72" height="10" rx="5" fill="#277ec2"/><rect x="0" y="19" width="104" height="10" rx="5" fill="#dceeff"/><rect x="0" y="19" width="45" height="10" rx="5" fill="#5c9ed3"/><rect x="0" y="38" width="104" height="10" rx="5" fill="#dceeff"/><rect x="0" y="38" width="25" height="10" rx="5" fill="#8ab8df"/></g>
+<text x="860" y="252" text-anchor="middle" class="step">Next-token</text><text x="860" y="274" text-anchor="middle" class="step">prediction</text><text x="860" y="298" text-anchor="middle" class="body">Select next token</text>
+<!-- 6 output -->
+<circle cx="981" cy="168" r="15" fill="url(#blue)"/><text x="981" y="173" text-anchor="middle" class="num">6</text>
+<g transform="translate(1015 180)"><path d="M0 0h88a9 9 0 0 1 9 9v29a9 9 0 0 1-9 9H40L22 61V47H9a9 9 0 0 1-9-9Z" fill="#e3f2ff" stroke="#3982bf" stroke-width="2"/><path d="M17 16h55M17 27h63M17 38h40" stroke="#2874b8" stroke-width="3" stroke-linecap="round"/></g>
+<text x="1060" y="252" text-anchor="middle" class="step">Output</text><text x="1060" y="278" text-anchor="middle" class="body">Readable AI</text><text x="1060" y="298" text-anchor="middle" class="body">response</text>
+<!-- repeat loop -->
+<path d="M860 333v34H676v-34" stroke="#347db6" stroke-width="2.5" fill="none" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<rect x="735" y="350" width="135" height="28" rx="14" fill="#d7ebfc"/><text x="802" y="369" text-anchor="middle" class="small">Repeat per token</text>
+<!-- transformer detail -->
+<rect x="70" y="425" width="1060" height="170" rx="20" fill="#fff" stroke="#c7def1" stroke-width="2"/>
+<text x="100" y="465" class="step">Inside the Transformer</text>
+<rect x="100" y="485" width="435" height="78" rx="12" fill="#e8f4ff"/><text x="317" y="516" text-anchor="middle" class="step">Self-attention</text><text x="317" y="540" text-anchor="middle" class="body">Learns which context tokens matter</text>
+<path d="M550 524h55" stroke="#4b83b5" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="620" y="485" width="475" height="78" rx="12" fill="#e8f4ff"/><text x="857" y="516" text-anchor="middle" class="step">Feed-forward network</text><text x="857" y="540" text-anchor="middle" class="body">Transforms contextual representations</text>
+<!-- training band -->
+<rect x="70" y="630" width="1060" height="130" rx="20" fill="url(#blue)"/>
+<text x="105" y="672" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff">Before inference: model training</text>
+<g font-family="Arial,sans-serif" font-size="16" fill="#fff"><text x="105" y="710">Large datasets</text><text x="310" y="710">→</text><text x="350" y="710">Predict next token</text><text x="555" y="710">→</text><text x="595" y="710">Calculate error</text><text x="770" y="710">→</text><text x="810" y="710">Update weights</text></g>
+<text x="105" y="739" font-family="Arial,sans-serif" font-size="13" fill="#d9ecff">Training learns model parameters. Inference uses the trained model to generate a response.</text>
+</svg>
