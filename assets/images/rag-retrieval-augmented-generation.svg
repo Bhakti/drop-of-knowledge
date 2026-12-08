@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">RAG: Retrieval-Augmented Generation</title><desc id="desc">Infographic showing knowledge sources flowing through ingestion and chunking, embeddings and vector search, retrieval, prompt augmentation and an LLM response, with a separate user query path.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#effaff"/><stop offset="1" stop-color="#e7f5ff"/></linearGradient><linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#2563eb"/></linearGradient><filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0f4c75" flood-opacity=".12"/></filter></defs>
+<rect width="1200" height="1500" rx="36" fill="url(#bg)"/>
+<circle cx="1080" cy="120" r="170" fill="#bae6fd" opacity=".35"/><circle cx="100" cy="1320" r="190" fill="#bfdbfe" opacity=".3"/>
+<text x="72" y="90" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#0c4a6e" letter-spacing="3">DROP OF KNOWLEDGE  /  AI FOUNDATION</text>
+<text x="72" y="190" font-family="Arial,sans-serif" font-size="82" font-weight="800" fill="#082f49">RAG</text>
+<text x="72" y="250" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#0369a1">Retrieval-Augmented Generation</text>
+<text x="72" y="305" font-family="Arial,sans-serif" font-size="27" fill="#334155">Give an AI model the right information before it answers.</text>
+<rect x="70" y="355" width="1060" height="170" rx="26" fill="#fff" filter="url(#shadow)"/>
+<text x="105" y="410" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#0c4a6e">WHY RAG?</text>
+<text x="105" y="460" font-family="Arial,sans-serif" font-size="25" fill="#334155">LLMs are powerful, but they may not know your latest or private information.</text>
+<text x="105" y="498" font-family="Arial,sans-serif" font-size="25" fill="#334155">RAG searches trusted sources and gives relevant context to the model.</text>
+<text x="72" y="600" font-family="Arial,sans-serif" font-size="39" font-weight="800" fill="#082f49">THE RAG ARCHITECTURE</text>
+<text x="72" y="642" font-family="Arial,sans-serif" font-size="22" fill="#475569">Two connected flows: prepare knowledge first, then answer each question.</text>
+<rect x="70" y="685" width="1060" height="280" rx="28" fill="#dff3ff" stroke="#7dd3fc" stroke-width="3"/>
+<text x="105" y="735" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#075985">1  KNOWLEDGE PREPARATION  ·  OFFLINE</text>
+<g filter="url(#shadow)">
+<rect x="105" y="780" width="205" height="130" rx="18" fill="#fff"/><rect x="350" y="780" width="205" height="130" rx="18" fill="#fff"/><rect x="595" y="780" width="205" height="130" rx="18" fill="#fff"/><rect x="840" y="780" width="245" height="130" rx="18" fill="#fff"/>
+</g>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<text x="207" y="825" font-size="24" font-weight="700" fill="#0c4a6e">Knowledge</text><text x="207" y="858" font-size="21" fill="#334155">PDFs · policies</text><text x="207" y="886" font-size="21" fill="#334155">databases · APIs</text>
+<text x="452" y="825" font-size="24" font-weight="700" fill="#0c4a6e">Ingestion</text><text x="452" y="858" font-size="21" fill="#334155">Extract · clean</text><text x="452" y="886" font-size="21" fill="#334155">split into chunks</text>
+<text x="697" y="825" font-size="24" font-weight="700" fill="#0c4a6e">Embeddings</text><text x="697" y="858" font-size="21" fill="#334155">Turn text into</text><text x="697" y="886" font-size="21" fill="#334155">numeric vectors</text>
+<text x="962" y="825" font-size="24" font-weight="700" fill="#0c4a6e">Search index</text><text x="962" y="858" font-size="21" fill="#334155">Store vectors, text</text><text x="962" y="886" font-size="21" fill="#334155">and metadata</text>
+</g>
+<g stroke="#0284c7" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M315 845h25m-10-10 10 10-10 10"/><path d="M560 845h25m-10-10 10 10-10 10"/><path d="M805 845h25m-10-10 10 10-10 10"/></g>
+<rect x="70" y="1000" width="1060" height="390" rx="28" fill="#fff" stroke="#93c5fd" stroke-width="3" filter="url(#shadow)"/>
+<text x="105" y="1055" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#075985">2  QUESTION ANSWERING  ·  AT REQUEST TIME</text>
+<g filter="url(#shadow)"><rect x="105" y="1100" width="210" height="115" rx="18" fill="#eff6ff"/><rect x="370" y="1100" width="210" height="115" rx="18" fill="#eff6ff"/><rect x="635" y="1100" width="210" height="115" rx="18" fill="#eff6ff"/><rect x="900" y="1100" width="190" height="115" rx="18" fill="#dcfce7"/></g>
+<g font-family="Arial,sans-serif" text-anchor="middle"><text x="210" y="1145" font-size="24" font-weight="700" fill="#1e40af">User question</text><text x="210" y="1180" font-size="20" fill="#334155">What do I need?</text><text x="475" y="1145" font-size="24" font-weight="700" fill="#1e40af">Retrieve</text><text x="475" y="1180" font-size="20" fill="#334155">Find relevant chunks</text><text x="740" y="1145" font-size="24" font-weight="700" fill="#1e40af">Add context</text><text x="740" y="1180" font-size="20" fill="#334155">Question + evidence</text><text x="995" y="1145" font-size="24" font-weight="700" fill="#166534">LLM answer</text><text x="995" y="1180" font-size="20" fill="#166534">Grounded response</text></g>
+<g stroke="#0284c7" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M320 1158h40m-12-12 12 12-12 12"/><path d="M585 1158h40m-12-12 12 12-12 12"/><path d="M850 1158h40m-12-12 12 12-12 12"/></g>
+<rect x="105" y="1250" width="985" height="85" rx="16" fill="#f0f9ff"/>
+<text x="135" y="1285" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#075985">IMPORTANT CONTROL</text><text x="135" y="1318" font-family="Arial,sans-serif" font-size="21" fill="#334155">Check permissions, source quality, freshness and answer evidence.</text>
+<text x="72" y="1440" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#0c4a6e">RAG = retrieve relevant knowledge + generate a contextual answer</text>
+</svg>
