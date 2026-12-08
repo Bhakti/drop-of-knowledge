@@ -8,6 +8,8 @@ pillars:
   - ai-engineering
   - ai-system-design
   - enterprise-ai-architecture
+date: 2026-12-04T08:54:10Z
+latest_pillar: "AI Engineering"
 ---
 
 <article class="page-shell">
