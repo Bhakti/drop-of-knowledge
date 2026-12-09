@@ -7,7 +7,6 @@ date: 2026-12-09
 primary_pillar: ai-system-design
 latest_pillar: "AI & Cloud-Native System Architecture"
 pillars:
-  - ai-engineering
   - ai-system-design
 ---
 
