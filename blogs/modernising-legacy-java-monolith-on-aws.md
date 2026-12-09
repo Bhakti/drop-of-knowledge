@@ -235,6 +235,7 @@ Customers / Web / Mobile / Partner Channels
   <h2>Conclusion: modernise the business, not just the code</h2>
   <p>Moving a legacy Java monolith to AWS is not a single migration event. It is a journey from tightly coupled delivery towards clearer business boundaries, independently evolvable capabilities and a more resilient operating model.</p>
   <p>The most effective approach is usually deliberate and incremental: understand the system, establish the cloud foundation, reduce internal coupling, extract capabilities where value is clear, protect data and transaction integrity, and retire legacy components only when the new path is proven.</p>
+  <p>For a detailed implementation walkthrough, see <a href="{{ '/blogs/strangler-fig-pattern-implementation-example/' | relative_url }}">Explain the Strangler Fig Pattern with a Practical Implementation Example</a>, which covers a Spring Boot extraction, data migration, traffic routing and rollback.</p>
   <p>A successful modernisation is measured not by the number of microservices created or AWS services adopted, but by safer change, better customer outcomes, stronger resilience and a platform that can evolve with the business.</p>
 
   <blockquote><strong>Modernise with purpose. Decompose with evidence. Migrate with control.</strong></blockquote>
