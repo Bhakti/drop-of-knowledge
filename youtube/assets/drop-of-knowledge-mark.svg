@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">Drop of Knowledge mark</title><desc id="desc">A luminous cyan and violet water droplet containing a circuit-brain motif.</desc>
+<defs>
+ <linearGradient id="drop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8BEAFF"/><stop offset=".48" stop-color="#16B9FF"/><stop offset="1" stop-color="#8B72FF"/></linearGradient>
+ <radialGradient id="bg"><stop offset="0" stop-color="#142B4B"/><stop offset="1" stop-color="#050B16"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="512" height="512" rx="96" fill="url(#bg)"/>
+<path d="M256 48 C221 111 126 207 126 300 a130 130 0 0 0 260 0 C386 207 291 111 256 48Z" fill="#071A31" stroke="url(#drop)" stroke-width="12" filter="url(#glow)"/>
+<path d="M256 153 V351 M256 206 C220 180 190 202 190 235 C190 259 210 271 232 271 M256 206 C292 180 322 202 322 235 C322 259 302 271 280 271 M256 252 C225 238 212 260 212 284 M256 252 C287 238 300 260 300 284 M232 271 V315 M280 271 V315 M212 284 H181 V305 M300 284 H331 V305 M256 315 V340" fill="none" stroke="#69DFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+<g fill="#B5F4FF"><circle cx="190" cy="235" r="7"/><circle cx="322" cy="235" r="7"/><circle cx="212" cy="284" r="7"/><circle cx="300" cy="284" r="7"/><circle cx="181" cy="305" r="7"/><circle cx="331" cy="305" r="7"/><circle cx="256" cy="340" r="7"/></g>
+<path d="M112 410 Q256 450 400 410" fill="none" stroke="#167FC1" stroke-width="4" opacity=".7"/>
+</svg>
