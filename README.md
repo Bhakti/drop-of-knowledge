@@ -2,11 +2,15 @@
 
 A practical knowledge platform covering Artificial Intelligence, AI Engineering, AI & Cloud-Native System Architecture, Enterprise AI Architecture, Forward Deployed Engineering, and Leadership & Mindset.
 
+**One Drop. Infinite Knowledge.**
+
 ## Explore
 
 - [Blogs](https://bhakti.github.io/drop-of-knowledge/blogs/) — ideas, insights, practical engineering lessons, and architecture perspectives.
 - [Learning Paths](https://bhakti.github.io/drop-of-knowledge/courses/) — structured learning journeys, modules, exercises, and hands-on projects.
-- [About Me](https://bhakti.github.io/drop-of-knowledge/about/)
+- [YouTube Brand & Production Guide](youtube/README.md) — channel identity, editorial standards, production workflow, publishing checklist and measurement.
+- [YouTube Content Calendar](youtube/content-calendar.csv) — initial eight-week publishing plan.
+- [About](https://bhakti.github.io/drop-of-knowledge/about/)
 
 ## Six knowledge pillars
 
@@ -24,4 +28,4 @@ A practical knowledge platform covering Artificial Intelligence, AI Engineering,
 
 ## Purpose
 
-Drop of Knowledge brings together concise articles and structured learning paths to help technology professionals move from concepts to sound engineering and architecture decisions, lead with clarity, and turn ideas into production-ready solutions.
+Drop of Knowledge brings together concise articles, structured learning paths, videos and hands-on projects to help technology professionals move from concepts to sound engineering and architecture decisions, lead with clarity, and turn ideas into production-ready solutions.
