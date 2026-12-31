@@ -1,9 +1,9 @@
-week,long_video,short_video,github_companion,primary_audience
-1,"What Is Agentic AI? Explained with a Banking Example","AI Agents vs ChatGPT in 40 Seconds","agentic-ai/01-agentic-ai-foundations","Both"
-2,"How to Design an Enterprise AI Architecture","What Is RAG?","ai-system-design/03-rag-architecture","Both"
-3,"Build Your First AI Agent with LangGraph","How an AI Agent Chooses a Tool","agentic-ai/02-first-langgraph-agent","Both"
-4,"Design a Secure AI-Powered Banking Onboarding System","Why AI Needs Human Approval","banking-ai-onboarding/README.md","Both"
-5,"RAG Architecture: From Documents to Grounded Answers","Embeddings Explained Visually","ai-system-design/03-rag-architecture","Both"
-6,"MCP Explained: Connecting AI Agents to Enterprise Tools","What Is MCP?","agentic-ai/03-mcp-tool-integration","Both"
-7,"Designing Reliable AI Agents: Retries, State and Guardrails","One Agent Failure Mode to Avoid","agentic-ai/04-reliability-and-guardrails","Experienced"
-8,"Cloud Architecture Trade-offs: Availability, Resilience and Cost","Multi-AZ vs Multi-Region","cloud-architecture/README.md","Both"
+week,long_video,short_video,playlist,github_companion
+1,"A Simple Spiritual Lesson That Can Change Your Day","One Thought to Start Your Day","Spirituality & Wisdom","youtube/README.md"
+2,"5 Small Habits for a More Positive Mindset","A 30-Second Mindset Reset","Positive Mindset & Personal Growth","youtube/README.md"
+3,"The Story and Meaning Behind a Powerful Quote","A Quote Worth Remembering","Quotes, Stories & Life Lessons","youtube/README.md"
+4,"Everyday Food Knowledge: Understanding What Is on Your Plate","One Interesting Food Fact","Food, Nutrition & Everyday Wellness","youtube/README.md"
+5,"What Gratitude Does to the Way We See Life","Try This Gratitude Practice","Spirituality & Wisdom","youtube/README.md"
+6,"How Artificial Intelligence Is Changing Everyday Life","AI Explained in 30 Seconds","Science, Technology & AI","ai-system-design/README.md"
+7,"An Indian Kitchen Ingredient: Uses, Traditions and Facts","Did You Know This About This Ingredient?","Food, Nutrition & Everyday Wellness","youtube/README.md"
+8,"A Fascinating Piece of History You Probably Never Learned","One Historical Fact in 30 Seconds","Culture, History & The World Around Us","youtube/README.md"
